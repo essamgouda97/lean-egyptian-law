@@ -1,0 +1,21 @@
+{
+ "law_en": "Income Tax Law 91 of 2005, Articles 8 and 13 (item 1) as replaced by Law 7 of 2024",
+ "law_ar": "قانون الضريبة على الدخل رقم ٩١ لسنة ٢٠٠٥، المادتان ٨ و١٣ (بند ١) كما استبدلهما القانون رقم ٧ لسنة ٢٠٢٤",
+ "in_force": "For salaries from 1 March 2024 (the first of the month after publication, Article 2 of Law 7 of 2024).",
+ "copies": [
+  {
+   "file": "law-7-2024-gazette.pdf",
+   "text": true,
+   "what": "Official Gazette No. 7 (bis A), 21 February 2024, pages 3 and 4: Law 7 of 2024",
+   "publisher": "Egyptian Tax Authority",
+   "kind": "government",
+   "url": "https://eta.gov.eg/sites/default/files/2024-03/law_no.7-2024.pdf",
+   "listed_at": "https://eta.gov.eg/ar/content/qwanyn-aldrybt-ly-aldkhl",
+   "fetched_at": "2026-12-13",
+   "sha256": "ad35b5aaf2bf9d10f5b4ddb5d8d571ead2a7933f0c38510186375721d1a91e09",
+   "served_sha256": "2aaec2ecac90165eb13ca738422c5a18775289b7e19fd861bcb7bed1ccd67cfc",
+   "note": "The Authority's server adds a web page after the end of the PDF. The file here is the served file cut at its last %%EOF marker; served_sha256 is the file as served."
+  }
+ ],
+ "later_changes": "Law 151 of 2026 changed other articles of the income tax law; it did not touch Articles 8 or 13 (checked 2026-12-13)."
+}

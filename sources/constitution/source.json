@@ -1,0 +1,17 @@
+{
+ "law_en": "The Constitution of the Arab Republic of Egypt, 2014, as amended in 2019",
+ "law_ar": "دستور جمهورية مصر العربية ٢٠١٤ المعدل في ٢٠١٩",
+ "copies": [
+  {
+   "file": "sis-constitution-ar.html",
+   "text": true,
+   "what": "The Constitution page of the State Information Service (Arabic), as amended in 2019",
+   "publisher": "State Information Service",
+   "kind": "government",
+   "url": "https://sis.gov.eg/ar/مصر/الدستور-المصرى/",
+   "fetched_at": "2026-12-13",
+   "sha256": "f1d55a1475b2621c2ab3a0cd703dc5f1786b13a1652dbb2b7a8525b89951a3ac",
+   "note": "The page leaves out some articles; every article used here is on it. The 2019 amendments did not change these articles."
+  }
+ ]
+}

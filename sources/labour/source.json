@@ -1,0 +1,18 @@
+{
+ "law_en": "Labour Law 14 of 2025",
+ "law_ar": "قانون العمل الصادر بالقانون رقم ١٤ لسنة ٢٠٢٥",
+ "in_force": "From 1 September 2025 (Article 13 of the issuing law).",
+ "copies": [
+  {
+   "file": "law-14-2025-gazette.pdf",
+   "text": true,
+   "what": "Official Gazette No. 18 (continued), 3 May 2025: Law 14 of 2025 issuing the Labour Law",
+   "publisher": "Ministry of Labour",
+   "kind": "government",
+   "url": "https://www.labour.gov.eg/media/0iedik3q/القانون-رقم-14-لسنة-2025-بإصدار-قانون-العمل.pdf",
+   "listed_at": "https://www.labour.gov.eg/ar/القوانين-والتشريعات/",
+   "fetched_at": "2026-12-13",
+   "sha256": "4e6dd6d27d1680dc36aa8767539aa24277306831f73eca3e0b0b08a4e96a62c0"
+  }
+ ]
+}

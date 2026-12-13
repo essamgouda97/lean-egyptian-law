@@ -1,0 +1,152 @@
+{
+ "id": "labour",
+ "title_en": "Labour Law 14 of 2025",
+ "title_ar": "قانون العمل رقم ١٤ لسنة ٢٠٢٥",
+ "about_en": "Your yearly raise, working hours, paid leave and notice, in force since 1 September 2025.",
+ "about_ar": "العلاوة السنوية وساعات العمل والإجازة السنوية ومهلة الإخطار، المعمول به منذ ١ سبتمبر ٢٠٢٥.",
+ "lean_file": "EgLaw/Labour.lean",
+ "checks_file": "EgLaw/LabourChecks.lean",
+ "drafted_by": {
+  "harness": "claude",
+  "vendor": "anthropic",
+  "model": "claude-opus-5-5",
+  "date": "2026-12-13"
+ },
+ "rules": [
+  {
+   "id": "l-12",
+   "article": "12",
+   "kind": "right",
+   "lean": [
+    "minimumRaiseRate",
+    "minimumRaise"
+   ],
+   "title_en": "A yearly raise of at least 3%",
+   "title_ar": "علاوة سنوية لا تقل عن ٣٪",
+   "plain_en": "Each year a worker gets a raise of at least 3% of their insured wage. A business in trouble can ask the National Wages Council to cut it or waive it.",
+   "plain_ar": "يحصل العامل كل سنة على علاوة لا تقل عن ٣٪ من أجره التأميني. ويمكن للمنشأة المتعثرة أن تطلب من المجلس القومي للأجور تخفيضها أو الإعفاء منها.",
+   "quote": "علاوة سنوية دورية فى تاريخ استحقاقها لا تقل عن (٣٪) من الأجر التأميني",
+   "numbers": [
+    {
+     "text": "٣٪",
+     "code": "30"
+    }
+   ]
+  },
+  {
+   "id": "l-117",
+   "article": "117",
+   "kind": "prohibition",
+   "lean": [
+    "maxHoursPerDay",
+    "maxHoursPerWeek",
+    "withinHours"
+   ],
+   "title_en": "Eight hours a day, 48 a week",
+   "title_ar": "ثماني ساعات يوميًا و٤٨ أسبوعيًا",
+   "plain_en": "Nobody may be made to work more than 8 hours a day or 48 hours a week, not counting meal and rest breaks.",
+   "plain_ar": "لا يجوز تشغيل العامل أكثر من ٨ ساعات في اليوم أو ٤٨ ساعة في الأسبوع، دون حساب فترات الطعام والراحة.",
+   "quote": "لا يجوز تشغيل العامل تشغيلا فعليا أكثر من ثمانى ساعات فى اليوم ، أو ثمان وأربعين ساعة فى الأسبوع",
+   "numbers": [
+    {
+     "text": "ثمانى",
+     "code": "8"
+    },
+    {
+     "text": "ثمان وأربعين",
+     "code": "48"
+    }
+   ],
+   "proofs": [
+    {
+     "lean": "seven_full_days_too_many",
+     "plain_en": "Eight hours on all seven days breaks the weekly limit, though each day is within the daily one.",
+     "plain_ar": "ثماني ساعات في كل أيام الأسبوع السبعة تتجاوز الحد الأسبوعي، مع أن كل يوم في حدود الحد اليومي."
+    }
+   ]
+  },
+  {
+   "id": "l-124",
+   "article": "124",
+   "kind": "right",
+   "lean": [
+    "Worker",
+    "annualLeaveDays"
+   ],
+   "title_en": "Paid leave",
+   "title_ar": "الإجازة السنوية",
+   "plain_en": "15 days of paid leave in the first year, 21 from the second, 30 after ten years or past age 50, 45 for people with disabilities, and 7 more for hazardous work.",
+   "plain_ar": "١٥ يومًا إجازة بأجر في السنة الأولى، و٢١ يومًا من السنة الثانية، و٣٠ يومًا بعد عشر سنوات أو بعد سن الخمسين، و٤٥ يومًا للأشخاص ذوي الإعاقة، و٧ أيام زيادة للأعمال الخطرة.",
+   "quote": "-١ خمسة عشر يوما فى السنة الأولى .\n-٢ واحد وعشرون يوما اعتبارا من السنة الثانية .\n-٣ ثلاثون يوما لمن أمضى عشر سنوات كاملة لدى صاحب عمل أو أكثر ، أو لمن تجاوزت سنه خمسين عاما .\n-٤ خمسة وأربعون يوما للأشخاص ذوى الإعاقة والأقزام .",
+   "numbers": [
+    {
+     "text": "خمسة عشر",
+     "code": "15"
+    },
+    {
+     "text": "واحد وعشرون",
+     "code": "21"
+    },
+    {
+     "text": "ثلاثون",
+     "code": "30"
+    },
+    {
+     "text": "عشر سنوات",
+     "code": "10"
+    },
+    {
+     "text": "خمسين",
+     "code": "50"
+    },
+    {
+     "text": "خمسة وأربعون",
+     "code": "45"
+    }
+   ],
+   "not_numbers": [
+    "-١",
+    "-٢",
+    "-٣",
+    "-٤"
+   ],
+   "note_en": "Less than a year of service gives leave in proportion, after at least six months; that part is not encoded yet.",
+   "proofs": [
+    {
+     "lean": "at_least_15_days",
+     "plain_en": "After a full first year, everyone gets at least 15 days.",
+     "plain_ar": "بعد سنة كاملة يحصل الجميع على ١٥ يومًا على الأقل."
+    },
+    {
+     "lean": "ten_years_30_days",
+     "plain_en": "Ten full years of service give at least 30 days.",
+     "plain_ar": "عشر سنوات خدمة كاملة تعطي ٣٠ يومًا على الأقل."
+    },
+    {
+     "lean": "hazardous_adds_7",
+     "plain_en": "Hazardous work always adds exactly 7 days.",
+     "plain_ar": "العمل الخطر يضيف دائمًا ٧ أيام بالضبط."
+    }
+   ]
+  },
+  {
+   "id": "l-156",
+   "article": "156",
+   "kind": "duty",
+   "lean": [
+    "noticeMonths"
+   ],
+   "title_en": "Three months' notice",
+   "title_ar": "إخطار قبل ثلاثة أشهر",
+   "plain_en": "Either side may end a contract with no end date by telling the other in writing three months before.",
+   "plain_ar": "يجوز لأي من طرفي عقد العمل غير محدد المدة إنهاؤه بشرط إخطار الطرف الآخر كتابة قبل ثلاثة أشهر.",
+   "quote": "جاز لأى من طرفيه إنهاؤه بشرط أن يخطر الطرف الآخر كتابة قبل الإنهاء بثلاثة أشهر",
+   "numbers": [
+    {
+     "text": "بثلاثة",
+     "code": "3"
+    }
+   ]
+  }
+ ]
+}

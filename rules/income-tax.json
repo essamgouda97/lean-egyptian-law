@@ -1,0 +1,184 @@
+{
+ "id": "income-tax",
+ "title_en": "Income Tax Law 91 of 2005",
+ "title_ar": "قانون الضريبة على الدخل رقم ٩١ لسنة ٢٠٠٥",
+ "about_en": "The tax on a salary: the bands, who loses the lower bands, rounding and the personal exemption, as amended by Law 7 of 2024.",
+ "about_ar": "الضريبة على المرتب: الشرائح، ومن يفقد الشرائح الأدنى، والتقريب، والإعفاء الشخصي، بعد تعديلها بالقانون رقم ٧ لسنة ٢٠٢٤.",
+ "lean_file": "EgLaw/IncomeTax.lean",
+ "checks_file": "EgLaw/IncomeTaxChecks.lean",
+ "drafted_by": {
+  "harness": "claude",
+  "vendor": "anthropic",
+  "model": "claude-opus-5-5",
+  "date": "2026-12-13"
+ },
+ "rules": [
+  {
+   "id": "it-8-bands",
+   "article": "8",
+   "kind": "amount",
+   "lean": [
+    "Band",
+    "scale"
+   ],
+   "title_en": "The tax bands",
+   "title_ar": "شرائح الضريبة",
+   "plain_en": "Net yearly income is taxed in bands: nothing on the first 40,000 pounds, then 10%, 15%, 20%, 22.5% and 25%, and 27.5% on income above 1,200,000 pounds.",
+   "plain_ar": "يُحسب الضريبة على صافي الدخل السنوي على شرائح: لا ضريبة على أول ٤٠ ألف جنيه، ثم ١٠٪ و١٥٪ و٢٠٪ و٢٢٫٥٪ و٢٥٪، و٢٧٫٥٪ على ما زاد على مليون و٢٠٠ ألف جنيه.",
+   "quote": "٪٠,٠٠ | من ١ جنيه إلى ٤٠,٠٠٠ جنيه | - | - | - | - | -\n٪١٠ | أكثر من ٤٠,٠٠٠ جنيه إلى ٥٥,٠٠٠ جنيه | من ١ جنيه إلى ٥٥,٠٠٠ جنيه | - | - | - | -\n٪١٥ | أكثر من ٥٥,٠٠٠ جنيه إلى ٧٠,٠٠٠ جنيه | أكثر من ٥٥,٠٠٠ جنيه إلى ٧٠,٠٠٠ جنيه | من ١ جنيه إلى ٧٠,٠٠٠ جنيه | - | - | -\n٪٢٠ | أكثر من ٧٠,٠٠٠ جنيه إلى ٢٠٠,٠٠٠ جنيه | أكثر من ٧٠,٠٠٠ جنيه إلى ٢٠٠,٠٠٠ جنيه | أكثر من ٧٠,٠٠٠ جنيه إلى ٢٠٠,٠٠٠ جنيه | من ١ جنيه إلى ٢٠٠,٠٠٠ جنيه | - | -\n٪٢٢,٥ | أكثر من ٢٠٠,٠٠٠ جنيه إلى ٤٠٠,٠٠٠ جنيه | أكثر من ٢٠٠,٠٠٠ جنيه إلى ٤٠٠,٠٠٠ جنيه | أكثر من ٢٠٠,٠٠٠ جنيه إلى ٤٠٠,٠٠٠ جنيه | أكثر من ٢٠٠,٠٠٠ جنيه إلى ٤٠٠,٠٠٠ جنيه | من ١ جنيه إلى ٤٠٠,٠٠٠ جنيه | -\n٪٢٥ | ما زاد على ٤٠٠,٠٠٠ جنيه | ما زاد على ٤٠٠,٠٠٠ جنيه | ما زاد على ٤٠٠,٠٠٠ جنيه | ما زاد على ٤٠٠,٠٠٠ جنيه | ما زاد على ٤٠٠,٠٠٠ جنيه | من ١ جنيه إلى ١,٢٠٠,٠٠٠ جنيه\n٪٢٧,٥ | - | - | - | - | - | ما زاد على ١,٢٠٠,٠٠٠ جنيه",
+   "numbers": [
+    {
+     "text": "٤٠,٠٠٠",
+     "code": "40000"
+    },
+    {
+     "text": "٥٥,٠٠٠",
+     "code": "55000"
+    },
+    {
+     "text": "٧٠,٠٠٠",
+     "code": "70000"
+    },
+    {
+     "text": "٢٠٠,٠٠٠",
+     "code": "200000"
+    },
+    {
+     "text": "٤٠٠,٠٠٠",
+     "code": "400000"
+    },
+    {
+     "text": "١,٢٠٠,٠٠٠",
+     "code": "1200000"
+    },
+    {
+     "text": "٪٠,٠٠",
+     "code": "0"
+    },
+    {
+     "text": "٪١٠",
+     "code": "100"
+    },
+    {
+     "text": "٪١٥",
+     "code": "150"
+    },
+    {
+     "text": "٪٢٠",
+     "code": "200"
+    },
+    {
+     "text": "٪٢٢,٥",
+     "code": "225"
+    },
+    {
+     "text": "٪٢٥",
+     "code": "250"
+    },
+    {
+     "text": "٪٢٧,٥",
+     "code": "275"
+    }
+   ],
+   "not_numbers": [
+    "من ١ جنيه"
+   ],
+   "proofs": [
+    {
+     "lean": "no_tax_up_to_40000",
+     "plain_en": "No tax on the first 40,000 pounds of net yearly income, whatever the income.",
+     "plain_ar": "لا ضريبة على أول ٤٠ ألف جنيه من صافي الدخل السنوي، أيًّا كان الدخل."
+    },
+    {
+     "lean": "tax_never_falls",
+     "plain_en": "More income never means less tax.",
+     "plain_ar": "زيادة الدخل لا تعني أبدًا ضريبة أقل."
+    }
+   ]
+  },
+  {
+   "id": "it-8-lost-bands",
+   "article": "8",
+   "kind": "amount",
+   "lean": [
+    "bandsLost",
+    "taxOnBands",
+    "tax"
+   ],
+   "title_en": "Higher incomes lose the lower bands",
+   "title_ar": "الدخول الأعلى تفقد الشرائح الأدنى",
+   "plain_en": "Past 600,000 pounds the tax-free band is lost, and each step up (700,000, 800,000, 900,000 and 1,200,000) loses the next band, on all of the income.",
+   "plain_ar": "إذا زاد صافي الدخل على ٦٠٠ ألف جنيه سقطت الشريحة المعفاة، ومع كل حد أعلى (٧٠٠ ألف و٨٠٠ ألف و٩٠٠ ألف ومليون و٢٠٠ ألف) تسقط الشريحة التالية، على الدخل كله.",
+   "quote": "سعر الضريبة | صافى الدخل الذى لم يتجاوز ٦٠٠,٠٠٠ جنيه | صافى الدخل الذى يتجاوز ٦٠٠,٠٠٠ جنيه ولم يتجاوز ٧٠٠,٠٠٠ جنيه | صافى الدخل الذى يتجاوز ٧٠٠,٠٠٠ جنيه ولم يتجاوز ٨٠٠,٠٠٠ جنيه | صافى الدخل الذى يتجاوز ٨٠٠,٠٠٠ جنيه ولم يتجاوز ٩٠٠,٠٠٠ جنيه | صافى الدخل الذى يتجاوز ٩٠٠,٠٠٠ جنيه ولم يتجاوز ١,٢٠٠,٠٠٠ جنيه | صافى الدخل أكثر من مليون ومائتى ألف جنيه",
+   "numbers": [
+    {
+     "text": "٦٠٠,٠٠٠",
+     "code": "600000"
+    },
+    {
+     "text": "٧٠٠,٠٠٠",
+     "code": "700000"
+    },
+    {
+     "text": "٨٠٠,٠٠٠",
+     "code": "800000"
+    },
+    {
+     "text": "٩٠٠,٠٠٠",
+     "code": "900000"
+    },
+    {
+     "text": "١,٢٠٠,٠٠٠",
+     "code": "1200000"
+    }
+   ],
+   "proofs": [
+    {
+     "lean": "cliff_at_600000",
+     "plain_en": "Ten pounds more past 600,000 cost 4,002.50 pounds more in tax.",
+     "plain_ar": "عشرة جنيهات زيادة فوق ٦٠٠ ألف جنيه تعني ٤٠٠٢٫٥٠ جنيه ضريبة إضافية."
+    }
+   ]
+  },
+  {
+   "id": "it-8-rounding",
+   "article": "8",
+   "kind": "amount",
+   "lean": [
+    "tax"
+   ],
+   "title_en": "Rounding down to ten pounds",
+   "title_ar": "التقريب لأقرب عشرة جنيهات أقل",
+   "plain_en": "Net yearly income is rounded down to a multiple of ten pounds before the tax is worked out.",
+   "plain_ar": "يُقرَّب صافي الدخل السنوي لأقرب عشرة جنيهات أقل قبل حساب الضريبة.",
+   "quote": "ويتم تقريب مجموع صافي الدخل السنوى عند حساب الضريبة لأقرب عشرة جنيهات أقل .",
+   "numbers": [
+    {
+     "text": "عشرة",
+     "code": "10"
+    }
+   ]
+  },
+  {
+   "id": "it-13-exemption",
+   "article": "13",
+   "kind": "exemption",
+   "lean": [
+    "personalExemption",
+    "salaryTax"
+   ],
+   "title_en": "The personal exemption",
+   "title_ar": "الإعفاء الشخصي",
+   "plain_en": "Every taxpayer takes 20,000 pounds a year off their income before tax.",
+   "plain_ar": "يُخصم من دخل كل ممول ٢٠ ألف جنيه سنويًا قبل حساب الضريبة.",
+   "quote": "مبلغ ٢٠٠٠٠ جنيه إعفاء شخصيا سنويا للممول",
+   "numbers": [
+    {
+     "text": "٢٠٠٠٠",
+     "code": "20000"
+    }
+   ],
+   "note_en": "Item 1 of Article 13, as replaced by Law 7 of 2024."
+  }
+ ]
+}

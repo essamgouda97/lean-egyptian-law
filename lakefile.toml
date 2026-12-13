@@ -1,0 +1,6 @@
+name = "lean-egyptian-law"
+version = "0.1.0"
+defaultTargets = ["EgLaw"]
+
+[[lean_lib]]
+name = "EgLaw"
