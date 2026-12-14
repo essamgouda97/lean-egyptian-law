@@ -15,4 +15,6 @@ jobs:
       - name: No unproved claims or extra axioms
         run: "! grep -rnE '\\bsorry\\b|^axiom |native_decide' EgLaw"
       - name: Quotes, numbers, sources and second-model agreement
-        run: python3 tools/check.py
+        run: python3 tools/check.py --export
+      - name: The browser calculator gives Lean's answers
+        run: node tools/test-calculator.mjs

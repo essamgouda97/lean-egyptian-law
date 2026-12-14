@@ -22,11 +22,12 @@ The goal is every Egyptian law, decree and decision, all at once: [GOAL.md](GOAL
 ## Run the checks
 
 You need [elan](https://github.com/leanprover/elan) (it installs the Lean version in
-`lean-toolchain`), Python 3 and `pdftotext` (poppler).
+`lean-toolchain`), Python 3, `pdftotext` (poppler) and, for the calculator, Node.
 
 ```sh
 lake build              # Lean proves every theorem in EgLaw/
 python3 tools/check.py  # quotes, numbers, sources and second-model agreement
+python3 tools/check.py --export && node tools/test-calculator.mjs  # the calculator matches Lean
 ```
 
 Both must pass on every commit (see `.github/workflows/check.yml`).
@@ -57,6 +58,9 @@ sources/<law>/transcriptions/  where a copy's text can't be extracted: each page
                         image by two models from different companies; they must match
 verifications/<law>/    second-model verdicts (tools/judge.py)
 examples/<law>.json     worked examples; check.py --export works them out with the Lean code
+EgLaw/Payslip.lean      a month's pay, chaining the rules together
+calculator/egypt-law.mjs  the same, for the browser; tools/test-calculator.mjs checks it gives
+                        Lean's answers on every case check.py --export works out
 goal.json               the goal and the size of the whole list
 tools/check.py          the checks that are not Lean proofs, and the export for readers
 ```

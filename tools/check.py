@@ -278,6 +278,40 @@ def run_examples(laws: list[dict]) -> dict[str, list[dict]]:
     return out
 
 
+# The browser calculator (calculator/egypt-law.mjs) must give Lean's answers on these cases.
+CALC = {"tax": "EgLaw.IncomeTax.tax", "salaryTax": "EgLaw.IncomeTax.salaryTax",
+        "totalRate": "EgLaw.SocialInsurance.totalRate", "contributionWageCap": "EgLaw.Payslip.contributionWageCap",
+        **{f: f"EgLaw.Payslip.{f}" for f in ("workerContribution", "employerContribution", "monthlyTax",
+                                               "takeHome", "minimumRaise", "leaveDays")}}
+
+
+def calculator_cases() -> list[dict]:
+    """Work out a grid of cases with the Lean code: every edge of the tax scale, the contribution
+    cap and the seven-year rises, and ordinary wages in between."""
+    wages = [0, 1, 999, 2700, 4999, 5000, 7000, 10000, 12345, 16699, 16700, 16701, 20000, 25000, 50001,
+             55555, 58340, 100000, 250000, 1000000]
+    years = [2019, 2020, 2026, 2027, 2028, 2029, 2030, 2033, 2034, 2055, 2060]
+    cases = [(f, [y, w]) for f in ("workerContribution", "employerContribution", "monthlyTax", "takeHome",
+                                   "minimumRaise") for y in years for w in wages]
+    cases += [("tax", [n]) for n in (0, 9, 40000, 40009, 55000, 70010, 200000, 400005, 600000, 600010, 700000,
+                                     700001, 800001, 900001, 1200000, 1200001, 5000000)]
+    cases += [("salaryTax", [n]) for n in (0, 20000, 60000, 120000, 620010)]
+    cases += [("totalRate", [n]) for n in (0, 6, 7, 13, 14, 34, 35, 70)]
+    cases += [("contributionWageCap", [y]) for y in (2000, 2026, 2040)]
+    cases += [("leaveDays", [fy, age]) for fy in (0, 1, 3, 9, 10, 30) for age in (20, 30, 50, 51)]
+    lines = ["import EgLaw"] + [f'#eval IO.println s!"C{i}={{{CALC[f]} {" ".join(map(str, a))}}}"'
+                                for i, (f, a) in enumerate(cases)]
+    with tempfile.TemporaryDirectory() as tmp:
+        script = pathlib.Path(tmp, "Cases.lean")
+        script.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        result = subprocess.run(["lake", "env", "lean", str(script)], cwd=ROOT, capture_output=True, text=True,
+                                timeout=600)
+    found = dict(re.findall(r"^C(\d+)=(\d+)$", result.stdout, re.M))
+    if result.returncode or len(found) != len(cases):
+        raise SystemExit("could not work out the calculator cases with Lean:\n" + (result.stdout + result.stderr)[-2000:])
+    return [{"fn": f, "args": a, "result": int(found[str(i)])} for i, (f, a) in enumerate(cases)]
+
+
 def main() -> int:
     problems: list[str] = []
     laws = [check_law(p, problems) for p in sorted((ROOT / "rules").glob("*.json"))]
@@ -299,7 +333,9 @@ def main() -> int:
         (ROOT / "export").mkdir(exist_ok=True)
         (ROOT / "export" / "rules.json").write_text(
             json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-        print("wrote export/rules.json")
+        (ROOT / "export" / "calculator-cases.json").write_text(json.dumps(calculator_cases()) + "\n", encoding="utf-8")
+        shutil.copy(ROOT / "calculator" / "egypt-law.mjs", ROOT / "export" / "egypt-law.mjs")
+        print("wrote export/rules.json, export/calculator-cases.json and export/egypt-law.mjs")
     return 0
 
 

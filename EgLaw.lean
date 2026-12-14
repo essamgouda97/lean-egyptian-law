@@ -8,3 +8,4 @@ import EgLaw.Labour
 import EgLaw.LabourChecks
 import EgLaw.SocialInsurance
 import EgLaw.SocialInsuranceChecks
+import EgLaw.Payslip
