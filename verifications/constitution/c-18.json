@@ -75,5 +75,23 @@
   "problems": [
    "The Lean code records only a Boolean that the share rises to world rates; it does not represent the article's requirement that the increase be gradual and continue until matching those rates."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "0bc3f162a62d482bad6facb22a19bbb8a541aa0921f4c3aa6a8e77fd0ae45804",
+  "agrees": true,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "ok",
+   "proofs": "ok"
+  },
+  "problems": []
  }
 ]

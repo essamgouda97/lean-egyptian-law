@@ -84,5 +84,23 @@
    "The Lean code omits the article’s prohibition on arbitrary dismissal, so it does not state the complete article rule.",
    "The article combines duties with a prohibition, so kind “duty” alone does not fully describe it."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "fe36715bf16ce9dcc44c1ba1f3c89bc23d05a644455a7d17ed0874981b802dd8",
+  "agrees": true,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "ok",
+   "proofs": "ok"
+  },
+  "problems": []
  }
 ]

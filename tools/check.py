@@ -28,6 +28,7 @@ import subprocess
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))  # so judge.py imports even under python3 -I
 KINDS = {"duty", "right", "prohibition", "permission", "power", "definition", "amount",
          "exemption", "penalty"}
 OFFICIAL = {"government", "parliament", "court", "gazette"}
