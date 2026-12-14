@@ -40,5 +40,25 @@
   "problems": [
    "No proof is provided for the numeric 2% spending floor."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "33c1231eba5e11b3ba1c0f4757921dd8124fe514e1454dc334e9115efa13ea4d",
+  "agrees": false,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "ok",
+   "proofs": "wrong"
+  },
+  "problems": [
+   "The proof theorem checks only the stored rate (20) and the true flag; it does not prove that the rule's subject is university education or that the increase is gradual and reaches world rates as stated in the proof sentence."
+  ]
  }
 ]

@@ -38,5 +38,25 @@
   "problems": [
    "The Lean code defines the tax bands but does not represent the article's rule that annual net income is rounded down to the nearest ten pounds before calculating tax."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "6c46fde7355229cd1e6340a7ab077d7bd2eeb8a067240ed458c165b24fe77ae8",
+  "agrees": false,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "wrong",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "ok",
+   "proofs": "ok"
+  },
+  "problems": [
+   "plain_en/plain_ar incorrectly say that the first 40,000 pounds are always untaxed; the article applies different starting bands at higher income levels, including 10% from the first pound once income exceeds 600,000 pounds."
+  ]
  }
 ]

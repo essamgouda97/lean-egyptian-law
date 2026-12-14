@@ -14,7 +14,7 @@ open EgLaw
 
 /-- Article 12: work is a right, a duty and an honour that the state guarantees. -/
 def workIsARight : Norm :=
-  ⟨12, .right, "everyone; the state guarantees it", "Work is a right, a duty and an honour that the state guarantees."⟩
+  ⟨12, .right, "the state guarantees it", "Work is a right, a duty and an honour that the state guarantees."⟩
 
 /-- Article 12: no citizen may be forced to work, except by law, for a public service, for a
 set time, for fair pay, and without harming their basic rights. -/
@@ -29,9 +29,9 @@ def workersRights : Norm :=
   ⟨13, .duty, "the state",
     "The state must keep workers' rights, work for balanced relations between the two sides of production, guarantee ways of collective bargaining, and protect workers from risks at work by making sure security, safety and occupational health conditions are met, all as the law sets out."⟩
 
-/-- Article 13: firing workers unfairly is forbidden. -/
+/-- Article 13: firing workers unfairly is forbidden, as the law sets out. -/
 def noUnfairFiring : Norm :=
-  ⟨13, .prohibition, "workers (protected)", "Workers may not be fired unfairly."⟩
+  ⟨13, .prohibition, "workers (protected)", "Workers may not be fired unfairly, all as the law sets out."⟩
 
 /-- Article 17: the state provides social insurance. -/
 def socialInsurance : Norm :=

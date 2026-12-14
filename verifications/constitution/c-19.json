@@ -43,5 +43,23 @@
    "The Lean definition records only the 4% spending floor; it does not state the article's requirement that the percentage rise gradually until matching global rates.",
    "No proof is provided for this rule, which computes a number."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "eed6c42b8e13c36d0c28a5f71e1d1c340d6517c47a884c32a634355a72178c43",
+  "agrees": true,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "ok",
+   "proofs": "ok"
+  },
+  "problems": []
  }
 ]

@@ -24,7 +24,8 @@
    "title_ar": "العمل حق",
    "plain_en": "Work is a right, a duty and an honour that the state guarantees.",
    "plain_ar": "العمل حق وواجب وشرف تكفله الدولة.",
-   "quote": "العمل حق، و واجب، وشرف تكفله الدولة."
+   "quote": "العمل حق، و واجب، وشرف تكفله الدولة.",
+   "note_en": "The sentence calls work a right, a duty and an honour; what the state guarantees is the right, so the kind is right. The ban on forced work in the next sentence is the rule c-12-forced."
   },
   {
    "id": "c-12-forced",
@@ -49,7 +50,7 @@
    "title_en": "Workers' rights",
    "title_ar": "حقوق العمال",
    "plain_en": "The state must keep workers' rights, work for balanced relations between employers and workers, guarantee collective bargaining, and protect workers from risks at work with security, safety and occupational health.",
-   "plain_ar": "تلتزم الدولة بالحفاظ على حقوق العمال، وبناء علاقات عمل متوازنة بين طرفي الإنتاج، وكفالة التفاوض الجماعي، وحماية العمال من مخاطر العمل بتوفير شروط الأمن والسلامة والصحة المهنية.",
+   "plain_ar": "تلتزم الدولة بالحفاظ على حقوق العمال، وتعمل على بناء علاقات عمل متوازنة بين طرفي الإنتاج، وتكفل سبل التفاوض الجماعي، وتعمل على حماية العمال من مخاطر العمل وتوفير شروط الأمن والسلامة والصحة المهنية.",
    "quote": "تلتزم الدولة بالحفاظ على حقوق العمال، وتعمل على بناء علاقات عمل متوازنة بين طرفى العملية الإنتاجية، وتكفل سبل التفاوض الجماعى، وتعمل على حماية العمال من مخاطر العمل وتوافر شروط الأمن والسلامة والصحة المهنية",
    "note_en": "The article ends with \"all as the law sets out\": the details are in the Labour Law."
   },
@@ -63,7 +64,7 @@
    "title_en": "No unfair firing",
    "title_ar": "حظر الفصل التعسفي",
    "plain_en": "Firing workers unfairly is forbidden, as the law sets out.",
-   "plain_ar": "يُحظر فصل العمال تعسفيًا، على النحو الذي ينظمه القانون.",
+   "plain_ar": "يُحظر فصل العمال تعسفيًا، وذلك كله على النحو الذي ينظمه القانون.",
    "quote": "ويحظر فصلهم تعسفيـاً، وذلك كله على النحو الذى ينظمه القانون."
   },
   {
@@ -102,8 +103,8 @@
    "proofs": [
     {
      "lean": "health_floor",
-     "plain_en": "Health gets at least 3%, rising toward world rates.",
-     "plain_ar": "للصحة ٣٪ على الأقل، تتصاعد حتى المعدلات العالمية."
+     "plain_en": "The floor for health is 3%, and it is marked as one that must rise toward world rates.",
+     "plain_ar": "الحد الأدنى لـالصحة هو ٣٪، وهو مُعلَّم بأنه يجب أن يتصاعد حتى المعدلات العالمية."
     },
     {
      "lean": "floors_add_up_to_10_percent",
@@ -135,8 +136,8 @@
    "proofs": [
     {
      "lean": "education_floor",
-     "plain_en": "Education gets at least 4%, rising toward world rates.",
-     "plain_ar": "للتعليم ٤٪ على الأقل، تتصاعد حتى المعدلات العالمية."
+     "plain_en": "The floor for education is 4%, and it is marked as one that must rise toward world rates.",
+     "plain_ar": "الحد الأدنى لـالتعليم هو ٤٪، وهو مُعلَّم بأنه يجب أن يتصاعد حتى المعدلات العالمية."
     }
    ]
   },
@@ -163,8 +164,8 @@
    "proofs": [
     {
      "lean": "university_education_floor",
-     "plain_en": "University education gets at least 2%, rising toward world rates.",
-     "plain_ar": "للتعليم الجامعي ٢٪ على الأقل، تتصاعد حتى المعدلات العالمية."
+     "plain_en": "The floor for university education is 2%, and it is marked as one that must rise toward world rates.",
+     "plain_ar": "الحد الأدنى لـالتعليم الجامعي هو ٢٪، وهو مُعلَّم بأنه يجب أن يتصاعد حتى المعدلات العالمية."
     }
    ]
   },
@@ -191,8 +192,8 @@
    "proofs": [
     {
      "lean": "research_floor",
-     "plain_en": "Scientific research gets at least 1%, rising toward world rates.",
-     "plain_ar": "للبحث العلمي ١٪ على الأقل، تتصاعد حتى المعدلات العالمية."
+     "plain_en": "The floor for scientific research is 1%, and it is marked as one that must rise toward world rates.",
+     "plain_ar": "الحد الأدنى لـالبحث العلمي هو ١٪، وهو مُعلَّم بأنه يجب أن يتصاعد حتى المعدلات العالمية."
     }
    ]
   },

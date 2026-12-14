@@ -37,5 +37,23 @@
    "proofs": "ok"
   },
   "problems": []
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "0f928acc2b9e1fe2a88ea8acb3dc405c450e56dd618dbde3e57d867316c4d274",
+  "agrees": true,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "ok",
+   "proofs": "ok"
+  },
+  "problems": []
  }
 ]

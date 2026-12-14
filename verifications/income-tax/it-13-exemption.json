@@ -38,5 +38,23 @@
   "problems": [
    "No proof is provided for the numeric personal exemption rule."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "fdac0b656db6de39a3e31e0776d97190cef6f5fe4ef0baa8bb96f67b221167d9",
+  "agrees": true,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "ok",
+   "proofs": "ok"
+  },
+  "problems": []
  }
 ]

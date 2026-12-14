@@ -41,5 +41,26 @@
    "The record combines a right with a prohibition, but its single kind is only “right.”",
    "The noForcedWork code says “No one may be forced,” which is broader than the article’s prohibition on forcing any citizen."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "a014bec50c89156231fcddfdaa2f4974526afdf2a137d3c9ef9302957f2ea2e2",
+  "agrees": false,
+  "fields": {
+   "kind": "wrong",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "wrong",
+   "proofs": "ok"
+  },
+  "problems": [
+   "The article also states that work is a duty and honour, and prohibits forced work subject to conditions; kind `right` alone does not capture what the article does.",
+   "The Lean scope says `everyone`, but the quoted article text does not explicitly state that scope."
+  ]
  }
 ]

@@ -1,0 +1,22 @@
+[
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "f450d84e808b3c165fb659c770cc2789707d7e100599e2106c05cc5c0808e918",
+  "agrees": false,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "wrong",
+   "proofs": "ok"
+  },
+  "problems": [
+   "The Lean code omits the article's qualification that the prohibition operates according to rules organized by law; no note_en authorizes leaving that condition out."
+  ]
+ }
+]

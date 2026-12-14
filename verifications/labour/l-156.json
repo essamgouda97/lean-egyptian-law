@@ -40,5 +40,23 @@
   "problems": [
    "The Lean function permits any notice period of three months or more, while the article specifies notice of three months; it also does not encode the article's written-notice, indefinite-contract, either-party, or Article 165 conditions."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "d1502f8a2563e250db6e0594354794f98ca1dee06ea5095ece0e58f9fd2cf145",
+  "agrees": true,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "ok",
+   "proofs": "ok"
+  },
+  "problems": []
  }
 ]

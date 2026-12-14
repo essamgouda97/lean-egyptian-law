@@ -41,5 +41,23 @@
    "The Lean code records the 1% floor but does not state the requirement that spending rises gradually until it matches world rates.",
    "No proof is provided for this numerical rule."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "8dea108ab7d1e5cc19b8faa31599fd9a6b7714e354746f477fec5b22bfdd93f1",
+  "agrees": true,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "ok",
+   "proofs": "ok"
+  },
+  "problems": []
  }
 ]
