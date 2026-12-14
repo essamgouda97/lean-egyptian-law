@@ -8,7 +8,15 @@ import EgLaw.IncomeTaxChecks
 namespace EgLaw.Constitution
 
 /-- The four spending floors add up to at least 10% of national income. -/
-theorem floors_add_up_to_10_percent : totalSpendingFloor = 10 := by decide
+theorem floors_add_up_to_10_percent : totalSpendingFloor = 100 := by decide
+
+/-- Each floor is the share its article names: 3%, 4%, 2% and 1%. -/
+theorem floors_are_as_written :
+    spendingFloors.map (fun f => (f.article, f.atLeast.perThousand)) =
+      [(18, 30), (19, 40), (21, 20), (23, 10)] := by decide
+
+/-- Every floor must rise toward world rates. -/
+theorem every_floor_rises : spendingFloors.all (·.risesToWorldRates) = true := by decide
 
 /-- Article 38 asks for several bands: the income tax scale has seven, and each band's rate
 is higher than the one before it. -/

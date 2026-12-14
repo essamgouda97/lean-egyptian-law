@@ -43,7 +43,8 @@ def bandsLost (income : Nat) : Nat :=
   else 5
 
 /-- The tax, in millimes, on `income` pounds under a list of bands, where the first band
-starts at `floor` pounds. -/
+starts at `floor` pounds. Subtraction on whole numbers stops at zero, so a band that starts
+above the income adds nothing. -/
 def taxOnBands (income : Nat) : Nat → List Band → Nat
   | _, [] => 0
   | floor, band :: rest =>

@@ -58,8 +58,15 @@ Fields:
 - numbers: does each listed number's code form mean the same as its words in the article
   (rates are in parts per thousand in the code, so 10% is 100)?
 - code: does the Lean code compute or state exactly what the article says, for every input?
-- proofs: does each proof's plain sentence say what its Lean theorem proves? "missing" if there
-  are none and the rule obviously needs one; "ok" if there are none and that is fine.
+- proofs: does each proof's plain sentence say what its Lean theorem proves? "missing" only if
+  a rule that computes a number has no proof at all. Rules that state a right, duty,
+  prohibition or permission with no computation need no proof.
+
+How to read the code: money is whole pounds and tax is whole millimes (1,000 to a pound);
+rates are parts per thousand, so 3% is 30; subtraction on whole numbers stops at zero, which
+is intended where a comment says so. A `Norm` records an article's rule in words. A field
+`note_en` in the record lists parts of the article that the rule leaves out on purpose:
+leaving those out is not wrong, but anything the rule does say must be right.
 
 Answer "ok", "wrong" or "missing" for each field, and list every problem in plain words
 (empty when all are ok).

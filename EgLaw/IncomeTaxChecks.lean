@@ -10,7 +10,7 @@ being true, the build fails.
 
 namespace EgLaw.IncomeTax
 
-/-- Nobody pays tax on the first 40,000 pounds of net yearly income. -/
+/-- Anyone whose net yearly income is 40,000 pounds or less pays no tax. -/
 theorem no_tax_up_to_40000 (income : Nat) (h : income ≤ 40000) : tax income = 0 := by
   have kept : income / 10 * 10 ≤ 600000 := by omega
   unfold tax roundDown bandsLost
@@ -21,6 +21,12 @@ theorem no_tax_up_to_40000 (income : Nat) (h : income ≤ 40000) : tax income = 
 example : tax 40000 = 0 := by decide
 example : tax 55000 = millimes 1500 := by decide
 example : tax 600000 = millimes 124750 := by decide
+
+/-- The last nine pounds do not count: income is rounded down to a multiple of ten. -/
+theorem tax_rounds_down_to_ten (tens extra : Nat) (h : extra < 10) :
+    tax (10 * tens + extra) = tax (10 * tens) := by
+  have same : (10 * tens + extra) / 10 * 10 = 10 * tens / 10 * 10 := by omega
+  simp only [tax, roundDown, same]
 
 /-- The 600,000-pound cliff: ten more pounds of income past 600,000 cost 4,002.50 pounds
 more in tax, because the tax-free band is lost on all of the income. -/

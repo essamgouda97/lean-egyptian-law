@@ -1,0 +1,26 @@
+[
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "03cb302d5be99bd984fcaf22b0d87459c50eb52d6d6e074b30c113704098afdf",
+  "agrees": false,
+  "fields": {
+   "kind": "ok",
+   "title": "wrong",
+   "plain": "wrong",
+   "quote": "ok",
+   "numbers": "wrong",
+   "code": "wrong",
+   "proofs": "missing"
+  },
+  "problems": [
+   "The English title says “schools,” while the article requires spending on education generally.",
+   "The English plain text narrows the requirement to school education; the article concerns education generally. It also does not mention that the gradual increase is toward global rates.",
+   "The number code is 4, but 4% must be represented as 40 under the stated parts-per-thousand convention.",
+   "The Lean entry uses 4 instead of the required 40 and labels the subject “school education” rather than education generally.",
+   "There are no proofs, although this spending-floor rule should have a proof checking its stated threshold."
+  ]
+ }
+]

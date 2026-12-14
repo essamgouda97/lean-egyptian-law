@@ -1,0 +1,22 @@
+[
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "0e2a39dcda4c6a68c2763e6341458fc56090208b5abb8c96e61cfc1902b6ca8f",
+  "agrees": false,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "wrong",
+   "proofs": "ok"
+  },
+  "problems": [
+   "The Lean code accepts lists of any length as a week and does not require exactly seven daily entries, so it does not state the rule exactly for every input."
+  ]
+ }
+]

@@ -19,17 +19,30 @@
    "kind": "right",
    "lean": [
     "minimumRaiseRate",
-    "minimumRaise"
+    "minimumRaise",
+    "monthsBetweenRaises"
    ],
    "title_en": "A yearly raise of at least 3%",
    "title_ar": "علاوة سنوية لا تقل عن ٣٪",
-   "plain_en": "Each year a worker gets a raise of at least 3% of their insured wage. A business in trouble can ask the National Wages Council to cut it or waive it.",
-   "plain_ar": "يحصل العامل كل سنة على علاوة لا تقل عن ٣٪ من أجره التأميني. ويمكن للمنشأة المتعثرة أن تطلب من المجلس القومي للأجور تخفيضها أو الإعفاء منها.",
-   "quote": "علاوة سنوية دورية فى تاريخ استحقاقها لا تقل عن (٣٪) من الأجر التأميني",
+   "plain_en": "Each year a worker gets a raise of at least 3% of their insured wage, due one year after hiring or after the last raise was due.",
+   "plain_ar": "يستحق العامل كل سنة علاوة لا تقل عن ٣٪ من أجره التأميني، بعد سنة من تاريخ التعيين أو من تاريخ استحقاق العلاوة السابقة.",
+   "quote": "علاوة سنوية دورية فى تاريخ استحقاقها لا تقل عن (٣٪) من الأجر التأميني ، وتستحق تلك العلاوة بانقضاء سنة من تاريخ التعيين ، أو من تاريخ استحقاق العلاوة الدورية السابقة",
    "numbers": [
     {
      "text": "٣٪",
      "code": "30"
+    },
+    {
+     "text": "سنة",
+     "code": "12"
+    }
+   ],
+   "note_en": "Not encoded: a business in economic difficulty can ask the National Wages Council to cut or waive the raise, which it decides within thirty days.",
+   "proofs": [
+    {
+     "lean": "raise_is_3_percent",
+     "plain_en": "The smallest raise is exactly 3% of the insured wage, for every wage.",
+     "plain_ar": "أقل علاوة هي ٣٪ بالضبط من الأجر التأميني، لكل أجر."
     }
    ]
   },
@@ -63,7 +76,8 @@
      "plain_en": "Eight hours on all seven days breaks the weekly limit, though each day is within the daily one.",
      "plain_ar": "ثماني ساعات في كل أيام الأسبوع السبعة تتجاوز الحد الأسبوعي، مع أن كل يوم في حدود الحد اليومي."
     }
-   ]
+   ],
+   "note_en": "Not encoded: the minister may lower the limits for some workers or industries, and Law 133 of 1961 on industrial work still applies."
   },
   {
    "id": "l-124",
@@ -75,9 +89,9 @@
    ],
    "title_en": "Paid leave",
    "title_ar": "الإجازة السنوية",
-   "plain_en": "15 days of paid leave in the first year, 21 from the second, 30 after ten years or past age 50, 45 for people with disabilities, and 7 more for hazardous work.",
-   "plain_ar": "١٥ يومًا إجازة بأجر في السنة الأولى، و٢١ يومًا من السنة الثانية، و٣٠ يومًا بعد عشر سنوات أو بعد سن الخمسين، و٤٥ يومًا للأشخاص ذوي الإعاقة، و٧ أيام زيادة للأعمال الخطرة.",
-   "quote": "-١ خمسة عشر يوما فى السنة الأولى .\n-٢ واحد وعشرون يوما اعتبارا من السنة الثانية .\n-٣ ثلاثون يوما لمن أمضى عشر سنوات كاملة لدى صاحب عمل أو أكثر ، أو لمن تجاوزت سنه خمسين عاما .\n-٤ خمسة وأربعون يوما للأشخاص ذوى الإعاقة والأقزام .",
+   "plain_en": "Paid leave each year: 15 days in the first year, 21 from the second, 30 after ten full years or past age 50, and 45 for people with disabilities and people with dwarfism. Seven more days for dangerous, unhealthy or remote work that the minister lists. Public holidays and weekly rest days do not count.",
+   "plain_ar": "الإجازة السنوية بأجر: ١٥ يومًا في السنة الأولى، و٢١ يومًا من السنة الثانية، و٣٠ يومًا بعد عشر سنوات كاملة أو بعد سن الخمسين، و٤٥ يومًا للأشخاص ذوي الإعاقة والأقزام. وتزاد سبعة أيام للأعمال الخطرة أو المضرة بالصحة أو في المناطق النائية التي يحددها الوزير. ولا تُحسب الأعياد والعطلات الرسمية والراحة الأسبوعية.",
+   "quote": "يستحق العامل إجازة سنوية بأجر ، لا يدخل فى حسابها أيام عطلات الأعياد والمناسبات الرسمية والراحة الأسبوعية ، وذلك على الوجه الآتى :\n-١ خمسة عشر يوما فى السنة الأولى .\n-٢ واحد وعشرون يوما اعتبارا من السنة الثانية .\n-٣ ثلاثون يوما لمن أمضى عشر سنوات كاملة لدى صاحب عمل أو أكثر ، أو لمن تجاوزت سنه خمسين عاما .\n-٤ خمسة وأربعون يوما للأشخاص ذوى الإعاقة والأقزام .\nوإذا قلت مدة خدمة العامل عن سنة تكون إجازته بنسبة المدة التى قضاها في العمل بشرط أن يكون قد أمضى ستة أشهر على الأقل فى خدمة صاحب العمل .\nوفى جميع الأحوال ، تزاد مدة الإجازة السنوية بمقدار سبعة أيام للعمال الذين يعملون فى الأعمال الخطرة ، أو المضرة بالصحة ، أو فى المناطق النائية ، والتى يصدر بتحديدها قرار من الوزير المختص بعد أخذ رأى الجهات المعنية .",
    "numbers": [
     {
      "text": "خمسة عشر",
@@ -102,6 +116,10 @@
     {
      "text": "خمسة وأربعون",
      "code": "45"
+    },
+    {
+     "text": "سبعة أيام",
+     "code": "7"
     }
    ],
    "not_numbers": [
@@ -110,12 +128,12 @@
     "-٣",
     "-٤"
    ],
-   "note_en": "Less than a year of service gives leave in proportion, after at least six months; that part is not encoded yet.",
+   "note_en": "Not encoded: with less than a year of service, leave is in proportion to the time served, if it is at least six months.",
    "proofs": [
     {
      "lean": "at_least_15_days",
-     "plain_en": "After a full first year, everyone gets at least 15 days.",
-     "plain_ar": "بعد سنة كاملة يحصل الجميع على ١٥ يومًا على الأقل."
+     "plain_en": "Everyone gets at least 15 days of leave for a year of service.",
+     "plain_ar": "يحصل الجميع على ١٥ يومًا على الأقل عن سنة الخدمة."
     },
     {
      "lean": "ten_years_30_days",
@@ -124,27 +142,38 @@
     },
     {
      "lean": "hazardous_adds_7",
-     "plain_en": "Hazardous work always adds exactly 7 days.",
-     "plain_ar": "العمل الخطر يضيف دائمًا ٧ أيام بالضبط."
+     "plain_en": "Listed dangerous, unhealthy or remote work always adds exactly 7 days.",
+     "plain_ar": "الأعمال الخطرة أو المضرة بالصحة أو في المناطق النائية تضيف دائمًا ٧ أيام بالضبط."
     }
    ]
   },
   {
    "id": "l-156",
    "article": "156",
-   "kind": "duty",
+   "kind": "permission",
    "lean": [
-    "noticeMonths"
+    "noticeMonths",
+    "mayEndOpenContract"
    ],
    "title_en": "Three months' notice",
    "title_ar": "إخطار قبل ثلاثة أشهر",
-   "plain_en": "Either side may end a contract with no end date by telling the other in writing three months before.",
-   "plain_ar": "يجوز لأي من طرفي عقد العمل غير محدد المدة إنهاؤه بشرط إخطار الطرف الآخر كتابة قبل ثلاثة أشهر.",
-   "quote": "جاز لأى من طرفيه إنهاؤه بشرط أن يخطر الطرف الآخر كتابة قبل الإنهاء بثلاثة أشهر",
+   "plain_en": "Either side may end a work contract with no end date by telling the other side in writing three months before. Article 165 still applies.",
+   "plain_ar": "يجوز لأي من طرفي عقد العمل غير محدد المدة إنهاؤه بشرط إخطار الطرف الآخر كتابة قبل ثلاثة أشهر، مع عدم الإخلال بالمادة ١٦٥.",
+   "quote": "مع عدم الإخلال بأحكام المادة (١٦٥) من هذا القانون إذا كان عقد العمل غير محدد المدة ، جاز لأى من طرفيه إنهاؤه بشرط أن يخطر الطرف الآخر كتابة قبل الإنهاء بثلاثة أشهر .",
    "numbers": [
     {
      "text": "بثلاثة",
      "code": "3"
+    }
+   ],
+   "not_numbers": [
+    "(١٦٥)"
+   ],
+   "proofs": [
+    {
+     "lean": "three_months_notice_enough",
+     "plain_en": "Three months' written notice is enough; two months is not.",
+     "plain_ar": "الإخطار الكتابي قبل ثلاثة أشهر يكفي، وقبل شهرين لا يكفي."
     }
    ]
   }

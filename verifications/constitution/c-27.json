@@ -1,0 +1,23 @@
+[
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "d2fd6ccac8998ba172fba8887b6728216ed6d348d23fdaff0c4b976921c6b6d1",
+  "agrees": false,
+  "fields": {
+   "kind": "ok",
+   "title": "wrong",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "wrong",
+   "proofs": "ok"
+  },
+  "problems": [
+   "The titles omit that the minimum applies to pensions as well as wages.",
+   "The Lean statement omits the condition that the maximum applies to every person working for pay in state bodies, and omits that the limits are according to law."
+  ]
+ }
+]

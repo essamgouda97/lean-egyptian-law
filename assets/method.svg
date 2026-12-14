@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 230" width="960" height="230" role="img" aria-labelledby="t d">
+  <title id="t">How a rule is checked</title>
+  <desc id="d">Official copy, then article text, then Lean code, then the checks, then a second model, then mizanmasr.com.</desc>
+  <style>
+    .box { fill: #f3f6f4; stroke: #6f8f80; stroke-width: 1.4; }
+    .gate { fill: #fff7e6; stroke: #c98a1e; stroke-width: 1.4; }
+    .t { font: 600 15px system-ui, -apple-system, "Segoe UI", sans-serif; fill: #1d2b24; }
+    .s { font: 400 12.5px system-ui, -apple-system, "Segoe UI", sans-serif; fill: #4c5f55; }
+    .a { stroke: #6f8f80; stroke-width: 1.4; fill: none; }
+    .h { fill: #6f8f80; }
+    .no { font: 400 12px system-ui, -apple-system, "Segoe UI", sans-serif; fill: #a2551f; }
+    @media (prefers-color-scheme: dark) {
+      .box { fill: #16211c; stroke: #8fa398; }
+      .gate { fill: #2a2416; stroke: #f5b84b; }
+      .t { fill: #eaf0e8; } .s { fill: #a7b7ac; } .a { stroke: #8fa398; } .h { fill: #8fa398; } .no { fill: #f0a46a; }
+    }
+  </style>
+  <defs><marker id="m" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="h" d="M0,0 L8,4 L0,8 Z"/></marker></defs>
+
+  <rect class="box" x="10" y="40" width="130" height="92" rx="10"/>
+  <text class="t" x="75" y="72" text-anchor="middle">Official copy</text>
+  <text class="s" x="75" y="94" text-anchor="middle">Gazette PDF or</text>
+  <text class="s" x="75" y="110" text-anchor="middle">government page</text>
+
+  <rect class="box" x="170" y="40" width="130" height="92" rx="10"/>
+  <text class="t" x="235" y="72" text-anchor="middle">Article text</text>
+  <text class="s" x="235" y="94" text-anchor="middle">every word found</text>
+  <text class="s" x="235" y="110" text-anchor="middle">in the copy</text>
+
+  <rect class="box" x="330" y="40" width="130" height="92" rx="10"/>
+  <text class="t" x="395" y="72" text-anchor="middle">Lean code</text>
+  <text class="s" x="395" y="94" text-anchor="middle">the rule, with</text>
+  <text class="s" x="395" y="110" text-anchor="middle">the same numbers</text>
+
+  <rect class="gate" x="490" y="40" width="130" height="92" rx="10"/>
+  <text class="t" x="555" y="72" text-anchor="middle">Checks</text>
+  <text class="s" x="555" y="94" text-anchor="middle">Lean proves it;</text>
+  <text class="s" x="555" y="110" text-anchor="middle">quotes match</text>
+
+  <rect class="gate" x="650" y="40" width="130" height="92" rx="10"/>
+  <text class="t" x="715" y="72" text-anchor="middle">Second model</text>
+  <text class="s" x="715" y="94" text-anchor="middle">another vendor</text>
+  <text class="s" x="715" y="110" text-anchor="middle">reads it blind</text>
+
+  <rect class="box" x="810" y="40" width="140" height="92" rx="10"/>
+  <text class="t" x="880" y="72" text-anchor="middle">mizanmasr.com</text>
+  <text class="s" x="880" y="94" text-anchor="middle">code next to the</text>
+  <text class="s" x="880" y="110" text-anchor="middle">official text</text>
+
+  <path class="a" d="M140,86 H166" marker-end="url(#m)"/>
+  <path class="a" d="M300,86 H326" marker-end="url(#m)"/>
+  <path class="a" d="M460,86 H486" marker-end="url(#m)"/>
+  <path class="a" d="M620,86 H646" marker-end="url(#m)"/>
+  <path class="a" d="M780,86 H806" marker-end="url(#m)"/>
+
+  <path class="a" d="M555,132 V170 H395 V136" marker-end="url(#m)" stroke-dasharray="4 4"/>
+  <path class="a" d="M715,132 V190 H395" stroke-dasharray="4 4"/>
+  <text class="no" x="475" y="210" text-anchor="middle">a failed check or a disagreement goes back to the code</text>
+</svg>

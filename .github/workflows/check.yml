@@ -1,0 +1,18 @@
+name: check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lean and pdftotext
+        run: |
+          sudo apt-get update -q && sudo apt-get install -yq poppler-utils
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Lean proves every claim
+        run: lake build
+      - name: No unproved claims or extra axioms
+        run: "! grep -rnE '\\bsorry\\b|^axiom |native_decide' EgLaw"
+      - name: Quotes, numbers, sources and second-model agreement
+        run: python3 tools/check.py

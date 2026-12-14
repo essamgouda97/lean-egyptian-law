@@ -18,26 +18,28 @@
    "article": "12",
    "kind": "right",
    "lean": [
-    "workIsARight"
+    "workIsARight",
+    "noForcedWork"
    ],
    "title_en": "Work is a right",
    "title_ar": "العمل حق",
-   "plain_en": "Work is a right, a duty and an honour. Nobody may be forced to work except by law, for a public service, for a set time and for fair pay.",
-   "plain_ar": "العمل حق وواجب وشرف. ولا يجوز إجبار أحد على العمل إلا بقانون، لخدمة عامة، لمدة محددة، وبأجر عادل.",
-   "quote": "العمل حق، و واجب، وشرف تكفله الدولة."
+   "plain_en": "Work is a right, a duty and an honour that the state guarantees. No citizen may be forced to work, except by law, for a public service, for a set time, for fair pay, and without harming their basic rights.",
+   "plain_ar": "العمل حق وواجب وشرف تكفله الدولة. ولا يجوز إجبار أي مواطن على العمل إلا بقانون، لأداء خدمة عامة، لمدة محددة، وبمقابل عادل، ودون إخلال بحقوقه الأساسية.",
+   "quote": "العمل حق، و واجب، وشرف تكفله الدولة. ولا يجوز إلزام أى مواطن بالعمل جبراً، إلا بمقتضى قانون، ولأداء خدمة عامة، لمدة محددة، وبمقابل عادل، ودون إخلال بالحقوق الأساسية للمكلفين بالعمل."
   },
   {
    "id": "c-13",
    "article": "13",
    "kind": "prohibition",
    "lean": [
+    "workersRights",
     "noUnfairFiring"
    ],
-   "title_en": "No unfair firing",
-   "title_ar": "لا فصل تعسفي",
-   "plain_en": "The state protects workers' rights, and firing workers unfairly is forbidden.",
-   "plain_ar": "تحمي الدولة حقوق العمال، ويُحظر فصلهم تعسفيًا.",
-   "quote": "تلتزم الدولة بالحفاظ على حقوق العمال"
+   "title_en": "Workers' rights, and no unfair firing",
+   "title_ar": "حقوق العمال وحظر الفصل التعسفي",
+   "plain_en": "The state must protect workers' rights, work towards balanced work relations, guarantee collective bargaining and protect workers from risks at work. Firing workers unfairly is forbidden. The law sets out the details.",
+   "plain_ar": "تلتزم الدولة بالحفاظ على حقوق العمال، وببناء علاقات عمل متوازنة، وبكفالة التفاوض الجماعي، وبحماية العمال من مخاطر العمل. ويُحظر فصلهم تعسفيًا. وينظم القانون التفاصيل.",
+   "quote": "تلتزم الدولة بالحفاظ على حقوق العمال، وتعمل على بناء علاقات عمل متوازنة بين طرفى العملية الإنتاجية، وتكفل سبل التفاوض الجماعى، وتعمل على حماية العمال من مخاطر العمل وتوافر شروط الأمن والسلامة والصحة المهنية، ويحظر فصلهم تعسفيـاً، وذلك كله على النحو الذى ينظمه القانون."
   },
   {
    "id": "c-17",
@@ -62,20 +64,30 @@
    ],
    "title_en": "At least 3% for health",
    "title_ar": "٣٪ على الأقل للصحة",
-   "plain_en": "Government spending on health must be at least 3% of the value of everything Egypt's people produce in a year, rising over time.",
-   "plain_ar": "لا يقل إنفاق الحكومة على الصحة عن ٣٪ من قيمة كل ما ينتجه المصريون في سنة، ويزيد تدريجيًا.",
-   "quote": "وتلتزم الدولة بتخصيص نسبة من الإنفاق الحكومى للصحة لا تقل عن 3% من الناتج القومى الإجمالى",
+   "plain_en": "Government spending on health must be at least 3% of gross national product (the value of everything Egypt's people produce in a year), rising gradually until it matches world rates.",
+   "plain_ar": "لا يقل إنفاق الحكومة على الصحة عن 3٪ من الناتج القومي الإجمالي (قيمة كل ما ينتجه المصريون في سنة)، ويتصاعد تدريجيًا حتى يتفق مع المعدلات العالمية.",
+   "quote": "وتلتزم الدولة بتخصيص نسبة من الإنفاق الحكومى للصحة لا تقل عن 3% من الناتج القومى الإجمالى تتصاعد تدريجياً حتى تتفق مع المعدلات العالمية",
    "numbers": [
     {
      "text": "3%",
-     "code": "3"
+     "code": "30"
     }
    ],
    "proofs": [
     {
+     "lean": "floors_are_as_written",
+     "plain_en": "The four floors are 3%, 4%, 2% and 1%, as the articles say.",
+     "plain_ar": "الحدود الأربعة هي ٣٪ و٤٪ و٢٪ و١٪ كما تنص المواد."
+    },
+    {
      "lean": "floors_add_up_to_10_percent",
-     "plain_en": "Health, schools, universities and research together get at least 10%.",
-     "plain_ar": "الصحة والتعليم والجامعات والبحث العلمي معًا لهم ١٠٪ على الأقل."
+     "plain_en": "Health, education, universities and research together get at least 10%.",
+     "plain_ar": "الصحة والتعليم والتعليم الجامعي والبحث العلمي معًا لهم ١٠٪ على الأقل."
+    },
+    {
+     "lean": "every_floor_rises",
+     "plain_en": "Every floor must rise toward world rates.",
+     "plain_ar": "كل حد يجب أن يتصاعد حتى المعدلات العالمية."
     }
    ]
   },
@@ -86,15 +98,15 @@
    "lean": [
     "spendingFloors"
    ],
-   "title_en": "At least 4% for schools",
+   "title_en": "At least 4% for education",
    "title_ar": "٤٪ على الأقل للتعليم",
-   "plain_en": "Government spending on school education must be at least 4% of the same measure, rising over time.",
-   "plain_ar": "لا يقل إنفاق الحكومة على التعليم عن ٤٪ من المقياس نفسه، ويزيد تدريجيًا.",
-   "quote": "وتلتزم الدولة بتخصيص نسبة من الإنفاق الحكومى للتعليم لا تقل عن 4% من الناتج القومى الإجمالى",
+   "plain_en": "Government spending on education must be at least 4% of gross national product (the value of everything Egypt's people produce in a year), rising gradually until it matches world rates.",
+   "plain_ar": "لا يقل إنفاق الحكومة على التعليم عن 4٪ من الناتج القومي الإجمالي (قيمة كل ما ينتجه المصريون في سنة)، ويتصاعد تدريجيًا حتى يتفق مع المعدلات العالمية.",
+   "quote": "وتلتزم الدولة بتخصيص نسبة من الإنفاق الحكومى للتعليم لا تقل عن 4% من الناتج القومى الإجمالى، تتصاعد تدريجيا حتى تتفق مع المعدلات العالمية",
    "numbers": [
     {
      "text": "4%",
-     "code": "4"
+     "code": "40"
     }
    ]
   },
@@ -107,13 +119,13 @@
    ],
    "title_en": "At least 2% for universities",
    "title_ar": "٢٪ على الأقل للتعليم الجامعي",
-   "plain_en": "Government spending on universities must be at least 2% of the same measure, rising over time.",
-   "plain_ar": "لا يقل إنفاق الحكومة على التعليم الجامعي عن ٢٪ من المقياس نفسه، ويزيد تدريجيًا.",
-   "quote": "وتلتزم الدولة بتخصيص نسبة من الإنفاق الحكومى للتعليم الجامعى لا تقل عن 2% من الناتج القومى الإجمالى",
+   "plain_en": "Government spending on university education must be at least 2% of gross national product (the value of everything Egypt's people produce in a year), rising gradually until it matches world rates.",
+   "plain_ar": "لا يقل إنفاق الحكومة على التعليم الجامعي عن 2٪ من الناتج القومي الإجمالي (قيمة كل ما ينتجه المصريون في سنة)، ويتصاعد تدريجيًا حتى يتفق مع المعدلات العالمية.",
+   "quote": "وتلتزم الدولة بتخصيص نسبة من الإنفاق الحكومى للتعليم الجامعى لا تقل عن 2% من الناتج القومى الإجمالى تتصاعد تدريجيا حتى تتفق مع المعدلات العالمية",
    "numbers": [
     {
      "text": "2%",
-     "code": "2"
+     "code": "20"
     }
    ]
   },
@@ -126,13 +138,13 @@
    ],
    "title_en": "At least 1% for research",
    "title_ar": "١٪ على الأقل للبحث العلمي",
-   "plain_en": "Government spending on scientific research must be at least 1% of the same measure, rising over time.",
-   "plain_ar": "لا يقل إنفاق الحكومة على البحث العلمي عن ١٪ من المقياس نفسه، ويزيد تدريجيًا.",
-   "quote": "وتخصص له نسبة من الإنفاق الحكومى لا تقل عن 1% من الناتج القومى الإجمالى",
+   "plain_en": "Government spending on scientific research must be at least 1% of gross national product (the value of everything Egypt's people produce in a year), rising gradually until it matches world rates.",
+   "plain_ar": "لا يقل إنفاق الحكومة على البحث العلمي عن 1٪ من الناتج القومي الإجمالي (قيمة كل ما ينتجه المصريون في سنة)، ويتصاعد تدريجيًا حتى يتفق مع المعدلات العالمية.",
+   "quote": "وتخصص له نسبة من الإنفاق الحكومى لا تقل عن 1% من الناتج القومى الإجمالى تتصاعد تدريجياً حتى تتفق مع المعدلات العالمية",
    "numbers": [
     {
      "text": "1%",
-     "code": "1"
+     "code": "10"
     }
    ]
   },
@@ -143,11 +155,11 @@
    "lean": [
     "minimumAndMaximumWage"
    ],
-   "title_en": "A minimum and a maximum wage",
-   "title_ar": "حد أدنى وحد أقصى للأجور",
-   "plain_en": "There must be a minimum wage and pension that allow a decent life, and a maximum wage for everyone paid by state bodies.",
-   "plain_ar": "يجب أن يكون هناك حد أدنى للأجور والمعاشات يضمن حياة كريمة، وحد أقصى لأجور العاملين في أجهزة الدولة.",
-   "quote": "والالتزام بحد أدنى للأجور والمعاشات يضمن الحياة الكريمة، وبحد أقصى فى أجهزة الدولة لكل من يعمل بأجر"
+   "title_en": "A minimum wage and pension, and a maximum wage",
+   "title_ar": "حد أدنى للأجور والمعاشات وحد أقصى للأجور",
+   "plain_en": "There must be a minimum for wages and pensions that allows a decent life, and a maximum in state bodies for everyone who works for pay, as the law sets out.",
+   "plain_ar": "يلتزم النظام الاقتصادي بحد أدنى للأجور والمعاشات يضمن الحياة الكريمة، وبحد أقصى في أجهزة الدولة لكل من يعمل بأجر، وفقًا للقانون.",
+   "quote": "والالتزام بحد أدنى للأجور والمعاشات يضمن الحياة الكريمة، وبحد أقصى فى أجهزة الدولة لكل من يعمل بأجر، وفقاً للقانون"
   },
   {
    "id": "c-38",

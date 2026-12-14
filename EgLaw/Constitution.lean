@@ -1,4 +1,5 @@
 import EgLaw.Norm
+import EgLaw.Money
 
 /-!
 # The Constitution of 2014, as amended in 2019: articles about money and work
@@ -11,46 +12,58 @@ namespace EgLaw.Constitution
 
 open EgLaw
 
-/-- Article 12: work is a right, a duty and an honour; nobody may be forced to work except
-by law, for a public service, for a set time and for fair pay. -/
+/-- Article 12: work is a right, a duty and an honour that the state guarantees. -/
 def workIsARight : Norm :=
-  ⟨12, .right, "every citizen", "Work is a right, a duty and an honour that the state guarantees."⟩
+  ⟨12, .right, "everyone; the state guarantees it", "Work is a right, a duty and an honour that the state guarantees."⟩
 
-/-- Article 13: the state protects workers' rights, and firing them unfairly is forbidden. -/
+/-- Article 12: no citizen may be forced to work, except by law, for a public service, for a
+set time, for fair pay, and without harming their basic rights. -/
+def noForcedWork : Norm :=
+  ⟨12, .prohibition, "every citizen",
+    "No one may be forced to work, except by law, for a public service, for a set time, for fair pay, and without harming their basic rights."⟩
+
+/-- Article 13: the state must protect workers' rights, as the law sets out. -/
+def workersRights : Norm :=
+  ⟨13, .duty, "the state", "The state must protect workers' rights, balanced work relations, collective bargaining and safety at work, as the law sets out."⟩
+
+/-- Article 13: firing workers unfairly is forbidden. -/
 def noUnfairFiring : Norm :=
-  ⟨13, .prohibition, "employers", "Workers may not be fired unfairly."⟩
+  ⟨13, .prohibition, "workers (protected)", "Workers may not be fired unfairly."⟩
 
 /-- Article 17: the state provides social insurance. -/
 def socialInsurance : Norm :=
   ⟨17, .duty, "the state", "The state guarantees social insurance services."⟩
 
 /-- Article 27: a minimum wage and pension that allow a decent life, and a maximum wage for
-everyone paid by state bodies. -/
+everyone who works for pay in state bodies, as the law sets out. -/
 def minimumAndMaximumWage : Norm :=
   ⟨27, .duty, "the economic system",
-    "There must be a minimum wage and pension that allow a decent life, and a maximum wage in state bodies."⟩
+    "There must be a minimum for wages and pensions that allows a decent life, and a maximum in state bodies for everyone who works for pay, as the law sets out."⟩
 
 /-- Article 38: taxes on people's income rise in bands with what they can pay. -/
 def progressiveIncomeTax : Norm :=
   ⟨38, .duty, "the tax system", "Income tax must rise in several bands with what people can pay."⟩
 
-/-- A share of the country's income that an article sets aside for something, at least. -/
+/-- The least share of the country's income that government spending on something must reach.
+Each article also says the share must rise gradually until it matches world rates. -/
 structure SpendingFloor where
   article : Nat
   what : String
-  percentOfNationalIncome : Nat
+  atLeast : Rate
+  risesToWorldRates : Bool
   deriving Repr
 
-/-- Articles 18, 19, 21 and 23: the least the government must spend, as a share of the
-value of everything the country's people produce in a year (gross national product). -/
+/-- Articles 18, 19, 21 and 23: the least the government must spend, as a share of the value
+of everything the country's people produce in a year (gross national product). Rates are
+parts per thousand, so 3% is `⟨30⟩`. -/
 def spendingFloors : List SpendingFloor :=
-  [ ⟨18, "health", 3⟩,
-    ⟨19, "school education", 4⟩,
-    ⟨21, "universities", 2⟩,
-    ⟨23, "scientific research", 1⟩ ]
+  [ ⟨18, "health", ⟨30⟩, true⟩,
+    ⟨19, "education", ⟨40⟩, true⟩,
+    ⟨21, "university education", ⟨20⟩, true⟩,
+    ⟨23, "scientific research", ⟨10⟩, true⟩ ]
 
-/-- Together, the four articles set aside at least this share. -/
+/-- Together, the four articles set aside at least this share, in parts per thousand. -/
 def totalSpendingFloor : Nat :=
-  (spendingFloors.map (·.percentOfNationalIncome)).sum
+  (spendingFloors.map (·.atLeast.perThousand)).sum
 
 end EgLaw.Constitution

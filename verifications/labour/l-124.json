@@ -1,0 +1,24 @@
+[
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "d83e506395602fca99b0a21f733dd6f8e3ab78fffb4754703f54519a0039b1a5",
+  "agrees": false,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "wrong",
+   "quote": "wrong",
+   "numbers": "ok",
+   "code": "wrong",
+   "proofs": "ok"
+  },
+  "problems": [
+   "plain omits the weekly-holiday exclusion, the proportional-leave and six-month condition, dwarfs, harmful-health and remote-area work, and the ministerial designation condition.",
+   "quote includes only the four base entitlement bullets; it omits the article's general paid-leave rule, proportional-leave paragraph, and seven-day increase paragraph.",
+   "code gives 21 days after one year instead of 15 days during the first year, models only disability and hazardous work, omits dwarfs, harmful-health and remote-area work, and omits proportional leave after six months of service."
+  ]
+ }
+]

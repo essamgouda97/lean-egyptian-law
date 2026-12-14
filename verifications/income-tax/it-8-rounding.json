@@ -1,0 +1,22 @@
+[
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "b5d49a9e2b484b416fdb514b7e0b11c8721cc363de97d00cfd785389ca609a48",
+  "agrees": false,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "ok",
+   "proofs": "missing"
+  },
+  "problems": [
+   "There are no proofs establishing that the Lean tax computation has the article's required rounding behavior."
+  ]
+ }
+]
