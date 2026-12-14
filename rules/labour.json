@@ -153,7 +153,9 @@
    "kind": "permission",
    "lean": [
     "noticeMonths",
-    "mayEndOpenContract"
+    "Side",
+    "Notice",
+    "mayEndContract"
    ],
    "title_en": "Three months' notice",
    "title_ar": "إخطار قبل ثلاثة أشهر",
@@ -171,11 +173,17 @@
    ],
    "proofs": [
     {
-     "lean": "three_months_notice_enough",
-     "plain_en": "Three months' written notice is enough; two months is not.",
-     "plain_ar": "الإخطار الكتابي قبل ثلاثة أشهر يكفي، وقبل شهرين لا يكفي."
+     "lean": "either_side_three_months",
+     "plain_en": "Either side may end a contract with no end date with three months' written notice.",
+     "plain_ar": "يجوز لأي من الطرفين إنهاء العقد غير محدد المدة بإخطار كتابي قبل ثلاثة أشهر."
+    },
+    {
+     "lean": "notice_must_be_written_and_three_months",
+     "plain_en": "Two months is not enough, notice that is not in writing is not enough, and a contract with an end date cannot be ended this way.",
+     "plain_ar": "شهران لا يكفيان، والإخطار غير المكتوب لا يكفي، والعقد محدد المدة لا يُنهى بهذه الطريقة."
     }
-   ]
+   ],
+   "note_en": "Notice given more than three months before also meets the condition, since the article sets the least time before the end. The limits that Article 165 adds are not written in code yet."
   }
  ]
 }

@@ -20,5 +20,25 @@
    "The Lean code only defines the number 3 and does not state the permission, indefinite-contract condition, written-notice condition, or three-month timing.",
    "No proofs are provided for the rule's legal behavior."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "453cf1f7e1b9a9f89e81125acc634b2dcb50faeceaba0871888cfa384d35f7bd",
+  "agrees": false,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "wrong",
+   "proofs": "ok"
+  },
+  "problems": [
+   "The Lean function permits any notice period of three months or more, while the article specifies notice of three months; it also does not encode the article's written-notice, indefinite-contract, either-party, or Article 165 conditions."
+  ]
  }
 ]

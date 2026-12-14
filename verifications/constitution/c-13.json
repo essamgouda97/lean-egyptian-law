@@ -20,5 +20,26 @@
    "The Lean code adds 'employers' as the prohibited actor, while the article only says that workers' arbitrary dismissal is prohibited without specifying the actor.",
    "There are no proofs, although this rule's Lean statement should have a proof checking that it matches the article."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "6e977c01e418d27e7b5b3fa9ba936db1da1c1d1c74ae06ff973fa44ab9ec651e",
+  "agrees": false,
+  "fields": {
+   "kind": "wrong",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "wrong",
+   "proofs": "ok"
+  },
+  "problems": [
+   "The rule combines state duties with a prohibition, so labeling the whole rule only as a prohibition is inaccurate.",
+   "The workersRights Lean statement leaves out the article's express protection against work risks and its requirements for security, safety, and occupational health."
+  ]
  }
 ]

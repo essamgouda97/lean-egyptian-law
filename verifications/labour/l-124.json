@@ -20,5 +20,23 @@
    "quote includes only the four base entitlement bullets; it omits the article's general paid-leave rule, proportional-leave paragraph, and seven-day increase paragraph.",
    "code gives 21 days after one year instead of 15 days during the first year, models only disability and hazardous work, omits dwarfs, harmful-health and remote-area work, and omits proportional leave after six months of service."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "d18ba7bc7b4f70c2e9508f86d35b1fd3fa4bfb99594703c0acc0d8c7f9a946c2",
+  "agrees": true,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "ok",
+   "proofs": "ok"
+  },
+  "problems": []
  }
 ]

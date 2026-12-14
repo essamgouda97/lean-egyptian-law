@@ -18,5 +18,25 @@
   "problems": [
    "The first proof's sentence says the first 40,000 pounds are untaxed whatever the total income, but its theorem only proves tax income = 0 when the entire income is at most 40,000."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "0ec232c444c3add9f74dd89dcf00e9bdb5f805cac27d53ee4c16570efdc24fdc",
+  "agrees": false,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "wrong",
+   "proofs": "ok"
+  },
+  "problems": [
+   "The Lean code defines the tax bands but does not represent the article's rule that annual net income is rounded down to the nearest ten pounds before calculating tax."
+  ]
  }
 ]

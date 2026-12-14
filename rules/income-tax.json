@@ -94,7 +94,8 @@
      "plain_en": "More income never means less tax.",
      "plain_ar": "زيادة الدخل لا تعني أبدًا ضريبة أقل."
     }
-   ]
+   ],
+   "note_en": "This rule is the table only. Rounding income down to ten pounds is the rule it-8-rounding, and which bands are lost at higher incomes is it-8-lost-bands; the function tax combines all three."
   },
   {
    "id": "it-8-lost-bands",
@@ -236,7 +237,14 @@
      "code": "20000"
     }
    ],
-   "note_en": "Item 1 of Article 13, as replaced by Law 7 of 2024."
+   "note_en": "Item 1 of Article 13, as replaced by Law 7 of 2024.",
+   "proofs": [
+    {
+     "lean": "exemption_frees_first_60000",
+     "plain_en": "After the exemption, anyone whose yearly income is 60,000 pounds or less pays no tax.",
+     "plain_ar": "بعد الإعفاء، لا يدفع ضريبة من لا يزيد دخله السنوي على ٦٠ ألف جنيه."
+    }
+   ]
   }
  ]
 }

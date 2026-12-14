@@ -100,4 +100,10 @@ theorem tax_never_falls {a b : Nat} (h : a ≤ b) : tax a ≤ tax b := by
   exact Nat.le_trans (taxLosing_mono_income _ hr)
     (taxLosing_mono_lost (bandsLost_mono hr) (bandsLost_le_five _) _)
 
+/-- Article 13: after the 20,000-pound personal exemption, anyone whose yearly income is
+60,000 pounds or less pays no tax. -/
+theorem exemption_frees_first_60000 (income : Nat) (h : income ≤ 60000) :
+    tax (income - personalExemption) = 0 :=
+  no_tax_up_to_40000 _ (by unfold personalExemption; omega)
+
 end EgLaw.IncomeTax

@@ -55,9 +55,23 @@ def annualLeaveDays (w : Worker) : Nat :=
 /-- Article 156: months of written notice needed to end a contract with no end date. -/
 def noticeMonths : Nat := 3
 
+/-- The two sides of a work contract. -/
+inductive Side
+  | employer
+  | worker
+  deriving Repr, DecidableEq
+
+/-- Notice that one side gives the other before ending the contract. -/
+structure Notice where
+  givenBy : Side
+  inWriting : Bool
+  monthsBefore : Nat
+  deriving Repr
+
 /-- Article 156: either side may end a contract with no end date if it tells the other side
-in writing at least three months before. Article 165 still applies. -/
-def mayEndOpenContract (writtenNoticeMonths : Nat) : Bool :=
-  writtenNoticeMonths ≥ noticeMonths
+in writing three months before the end. Notice given earlier also meets this. The limits in
+Article 165 are not written here yet. -/
+def mayEndContract (openEnded : Bool) (notice : Notice) : Bool :=
+  openEnded && notice.inWriting && notice.monthsBefore ≥ noticeMonths
 
 end EgLaw.Labour

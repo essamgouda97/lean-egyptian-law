@@ -18,5 +18,23 @@
   "problems": [
    "There are no proofs establishing that the Lean tax computation has the article's required rounding behavior."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "14b2962e8bcd952e638925dc161c428b78231154a628c1f2f989803b21465e00",
+  "agrees": true,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "ok",
+   "proofs": "ok"
+  },
+  "problems": []
  }
 ]

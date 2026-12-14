@@ -19,5 +19,23 @@
    "The titles omit that the minimum applies to pensions as well as wages.",
    "The Lean statement omits the condition that the maximum applies to every person working for pay in state bodies, and omits that the limits are according to law."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "301022bc1de08d3b74b140f2e370e695c296a005dbf29099bc62ca85a626a83c",
+  "agrees": true,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "ok",
+   "proofs": "ok"
+  },
+  "problems": []
  }
 ]

@@ -18,6 +18,26 @@ theorem floors_are_as_written :
 /-- Every floor must rise toward world rates. -/
 theorem every_floor_rises : spendingFloors.all (·.risesToWorldRates) = true := by decide
 
+/-- Article 18: health gets at least 3%, rising gradually toward world rates. -/
+theorem health_floor :
+    (floorOf 18).map (fun f => (f.atLeast.perThousand, f.risesToWorldRates)) = some (30, true) := by
+  decide
+
+/-- Article 19: education gets at least 4%, rising gradually toward world rates. -/
+theorem education_floor :
+    (floorOf 19).map (fun f => (f.atLeast.perThousand, f.risesToWorldRates)) = some (40, true) := by
+  decide
+
+/-- Article 21: university education gets at least 2%, rising gradually toward world rates. -/
+theorem university_education_floor :
+    (floorOf 21).map (fun f => (f.atLeast.perThousand, f.risesToWorldRates)) = some (20, true) := by
+  decide
+
+/-- Article 23: research gets at least 1%, rising gradually toward world rates. -/
+theorem research_floor :
+    (floorOf 23).map (fun f => (f.atLeast.perThousand, f.risesToWorldRates)) = some (10, true) := by
+  decide
+
 /-- Article 38 asks for several bands: the income tax scale has seven, and each band's rate
 is higher than the one before it. -/
 theorem income_tax_has_rising_bands :

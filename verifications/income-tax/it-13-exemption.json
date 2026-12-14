@@ -18,5 +18,25 @@
   "problems": [
    "The Lean record includes salaryTax, which imposes an additional tax computation not stated by Article 13; the article only provides the annual personal exemption amount."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "a3788f0f2f9e554414d37551aa4baa9034b09764f332545d03b3cc202b31edb9",
+  "agrees": false,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "ok",
+   "proofs": "missing"
+  },
+  "problems": [
+   "No proof is provided for the numeric personal exemption rule."
+  ]
  }
 ]

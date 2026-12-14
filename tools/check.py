@@ -36,7 +36,7 @@ HARAKAT = re.compile("[\u064B-\u065F\u0670\u0640\uE000-\uF8FF]")
 DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789")
 NUMBER = re.compile(r"\d+(?:[.,٫٬]\d+)*")
 WORD = re.compile(r"[\u0621-\u064A\u0671-\u06D3]+|\d+")
-DECL = re.compile(r"^(?:private\s+)?(?:def|theorem|abbrev|structure)\s+([^\s(:]+)")
+DECL = re.compile(r"^(?:private\s+)?(?:def|theorem|abbrev|structure|inductive)\s+([^\s(:]+)")
 
 
 def norm(text: str) -> str:
@@ -190,12 +190,19 @@ def export(laws: list[dict]) -> dict:
         rules = []
         for rule in law["rules"]:
             parts = [dict(code[n], name=n) for n in rule["lean"]]
-            rules.append({**rule, "file": law["lean_file"], "code": parts,
+            path = ROOT / "verifications" / law["id"] / f"{rule['id']}.json"
+            runs = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+            from judge import packet
+            _, fingerprint = packet(law, rule)
+            agreed = [{k: r[k] for k in ("harness", "vendor", "model", "date")} for r in runs
+                      if r["agrees"] and r["fingerprint"] == fingerprint]
+            rules.append({**rule, "file": law["lean_file"], "code": parts, "agreed": agreed[-1:],
                           "proofs": [dict(p, **{k: checks[p["lean"]][k] for k in ("start", "end", "code")},
                                           file=law.get("checks_file", law["lean_file"]))
                                      for p in rule.get("proofs", [])]})
         out.append({k: v for k, v in law.items() if k != "rules"} | {"source": source, "rules": rules})
-    return {"format": 1, "laws": out}
+    stages = json.loads((ROOT / "stages.json").read_text(encoding="utf-8"))
+    return {"format": 1, "stages": stages, "laws": out}
 
 
 def main() -> int:

@@ -20,11 +20,14 @@ def workIsARight : Norm :=
 set time, for fair pay, and without harming their basic rights. -/
 def noForcedWork : Norm :=
   ⟨12, .prohibition, "every citizen",
-    "No one may be forced to work, except by law, for a public service, for a set time, for fair pay, and without harming their basic rights."⟩
+    "No citizen may be forced to work, except by law, for a public service, for a set time, for fair pay, and without harming their basic rights."⟩
 
-/-- Article 13: the state must protect workers' rights, as the law sets out. -/
+/-- Article 13: the state must protect workers' rights, build balanced work relations, guarantee
+collective bargaining, and protect workers from risks at work with security, safety and
+occupational health, as the law sets out. -/
 def workersRights : Norm :=
-  ⟨13, .duty, "the state", "The state must protect workers' rights, balanced work relations, collective bargaining and safety at work, as the law sets out."⟩
+  ⟨13, .duty, "the state",
+    "The state must keep workers' rights, work for balanced relations between the two sides of production, guarantee ways of collective bargaining, and protect workers from risks at work by making sure security, safety and occupational health conditions are met, all as the law sets out."⟩
 
 /-- Article 13: firing workers unfairly is forbidden. -/
 def noUnfairFiring : Norm :=
@@ -61,6 +64,10 @@ def spendingFloors : List SpendingFloor :=
     ⟨19, "education", ⟨40⟩, true⟩,
     ⟨21, "university education", ⟨20⟩, true⟩,
     ⟨23, "scientific research", ⟨10⟩, true⟩ ]
+
+/-- The floor an article sets, if it sets one. -/
+def floorOf (article : Nat) : Option SpendingFloor :=
+  spendingFloors.find? (·.article == article)
 
 /-- Together, the four articles set aside at least this share, in parts per thousand. -/
 def totalSpendingFloor : Nat :=

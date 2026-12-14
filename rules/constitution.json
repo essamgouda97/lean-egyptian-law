@@ -18,28 +18,53 @@
    "article": "12",
    "kind": "right",
    "lean": [
-    "workIsARight",
-    "noForcedWork"
+    "workIsARight"
    ],
    "title_en": "Work is a right",
    "title_ar": "العمل حق",
-   "plain_en": "Work is a right, a duty and an honour that the state guarantees. No citizen may be forced to work, except by law, for a public service, for a set time, for fair pay, and without harming their basic rights.",
-   "plain_ar": "العمل حق وواجب وشرف تكفله الدولة. ولا يجوز إجبار أي مواطن على العمل إلا بقانون، لأداء خدمة عامة، لمدة محددة، وبمقابل عادل، ودون إخلال بحقوقه الأساسية.",
-   "quote": "العمل حق، و واجب، وشرف تكفله الدولة. ولا يجوز إلزام أى مواطن بالعمل جبراً، إلا بمقتضى قانون، ولأداء خدمة عامة، لمدة محددة، وبمقابل عادل، ودون إخلال بالحقوق الأساسية للمكلفين بالعمل."
+   "plain_en": "Work is a right, a duty and an honour that the state guarantees.",
+   "plain_ar": "العمل حق وواجب وشرف تكفله الدولة.",
+   "quote": "العمل حق، و واجب، وشرف تكفله الدولة."
+  },
+  {
+   "id": "c-12-forced",
+   "article": "12",
+   "kind": "prohibition",
+   "lean": [
+    "noForcedWork"
+   ],
+   "title_en": "No forced work",
+   "title_ar": "لا عمل جبريًا",
+   "plain_en": "No citizen may be forced to work, except by law, for a public service, for a set time, for fair pay, and without harming their basic rights.",
+   "plain_ar": "لا يجوز إجبار أي مواطن على العمل إلا بقانون، لأداء خدمة عامة، لمدة محددة، وبمقابل عادل، ودون إخلال بحقوقه الأساسية.",
+   "quote": "ولا يجوز إلزام أى مواطن بالعمل جبراً، إلا بمقتضى قانون، ولأداء خدمة عامة، لمدة محددة، وبمقابل عادل، ودون إخلال بالحقوق الأساسية للمكلفين بالعمل."
   },
   {
    "id": "c-13",
    "article": "13",
+   "kind": "duty",
+   "lean": [
+    "workersRights"
+   ],
+   "title_en": "Workers' rights",
+   "title_ar": "حقوق العمال",
+   "plain_en": "The state must keep workers' rights, work for balanced relations between employers and workers, guarantee collective bargaining, and protect workers from risks at work with security, safety and occupational health.",
+   "plain_ar": "تلتزم الدولة بالحفاظ على حقوق العمال، وبناء علاقات عمل متوازنة بين طرفي الإنتاج، وكفالة التفاوض الجماعي، وحماية العمال من مخاطر العمل بتوفير شروط الأمن والسلامة والصحة المهنية.",
+   "quote": "تلتزم الدولة بالحفاظ على حقوق العمال، وتعمل على بناء علاقات عمل متوازنة بين طرفى العملية الإنتاجية، وتكفل سبل التفاوض الجماعى، وتعمل على حماية العمال من مخاطر العمل وتوافر شروط الأمن والسلامة والصحة المهنية",
+   "note_en": "The article ends with \"all as the law sets out\": the details are in the Labour Law."
+  },
+  {
+   "id": "c-13-firing",
+   "article": "13",
    "kind": "prohibition",
    "lean": [
-    "workersRights",
     "noUnfairFiring"
    ],
-   "title_en": "Workers' rights, and no unfair firing",
-   "title_ar": "حقوق العمال وحظر الفصل التعسفي",
-   "plain_en": "The state must protect workers' rights, work towards balanced work relations, guarantee collective bargaining and protect workers from risks at work. Firing workers unfairly is forbidden. The law sets out the details.",
-   "plain_ar": "تلتزم الدولة بالحفاظ على حقوق العمال، وببناء علاقات عمل متوازنة، وبكفالة التفاوض الجماعي، وبحماية العمال من مخاطر العمل. ويُحظر فصلهم تعسفيًا. وينظم القانون التفاصيل.",
-   "quote": "تلتزم الدولة بالحفاظ على حقوق العمال، وتعمل على بناء علاقات عمل متوازنة بين طرفى العملية الإنتاجية، وتكفل سبل التفاوض الجماعى، وتعمل على حماية العمال من مخاطر العمل وتوافر شروط الأمن والسلامة والصحة المهنية، ويحظر فصلهم تعسفيـاً، وذلك كله على النحو الذى ينظمه القانون."
+   "title_en": "No unfair firing",
+   "title_ar": "حظر الفصل التعسفي",
+   "plain_en": "Firing workers unfairly is forbidden, as the law sets out.",
+   "plain_ar": "يُحظر فصل العمال تعسفيًا، على النحو الذي ينظمه القانون.",
+   "quote": "ويحظر فصلهم تعسفيـاً، وذلك كله على النحو الذى ينظمه القانون."
   },
   {
    "id": "c-17",
@@ -60,7 +85,8 @@
    "kind": "amount",
    "lean": [
     "SpendingFloor",
-    "spendingFloors"
+    "spendingFloors",
+    "floorOf"
    ],
    "title_en": "At least 3% for health",
    "title_ar": "٣٪ على الأقل للصحة",
@@ -75,19 +101,14 @@
    ],
    "proofs": [
     {
-     "lean": "floors_are_as_written",
-     "plain_en": "The four floors are 3%, 4%, 2% and 1%, as the articles say.",
-     "plain_ar": "الحدود الأربعة هي ٣٪ و٤٪ و٢٪ و١٪ كما تنص المواد."
+     "lean": "health_floor",
+     "plain_en": "Health gets at least 3%, rising toward world rates.",
+     "plain_ar": "للصحة ٣٪ على الأقل، تتصاعد حتى المعدلات العالمية."
     },
     {
      "lean": "floors_add_up_to_10_percent",
      "plain_en": "Health, education, universities and research together get at least 10%.",
      "plain_ar": "الصحة والتعليم والتعليم الجامعي والبحث العلمي معًا لهم ١٠٪ على الأقل."
-    },
-    {
-     "lean": "every_floor_rises",
-     "plain_en": "Every floor must rise toward world rates.",
-     "plain_ar": "كل حد يجب أن يتصاعد حتى المعدلات العالمية."
     }
    ]
   },
@@ -96,7 +117,9 @@
    "article": "19",
    "kind": "amount",
    "lean": [
-    "spendingFloors"
+    "SpendingFloor",
+    "spendingFloors",
+    "floorOf"
    ],
    "title_en": "At least 4% for education",
    "title_ar": "٤٪ على الأقل للتعليم",
@@ -108,6 +131,13 @@
      "text": "4%",
      "code": "40"
     }
+   ],
+   "proofs": [
+    {
+     "lean": "education_floor",
+     "plain_en": "Education gets at least 4%, rising toward world rates.",
+     "plain_ar": "للتعليم ٤٪ على الأقل، تتصاعد حتى المعدلات العالمية."
+    }
    ]
   },
   {
@@ -115,7 +145,9 @@
    "article": "21",
    "kind": "amount",
    "lean": [
-    "spendingFloors"
+    "SpendingFloor",
+    "spendingFloors",
+    "floorOf"
    ],
    "title_en": "At least 2% for universities",
    "title_ar": "٢٪ على الأقل للتعليم الجامعي",
@@ -127,6 +159,13 @@
      "text": "2%",
      "code": "20"
     }
+   ],
+   "proofs": [
+    {
+     "lean": "university_education_floor",
+     "plain_en": "University education gets at least 2%, rising toward world rates.",
+     "plain_ar": "للتعليم الجامعي ٢٪ على الأقل، تتصاعد حتى المعدلات العالمية."
+    }
    ]
   },
   {
@@ -134,7 +173,9 @@
    "article": "23",
    "kind": "amount",
    "lean": [
-    "spendingFloors"
+    "SpendingFloor",
+    "spendingFloors",
+    "floorOf"
    ],
    "title_en": "At least 1% for research",
    "title_ar": "١٪ على الأقل للبحث العلمي",
@@ -145,6 +186,13 @@
     {
      "text": "1%",
      "code": "10"
+    }
+   ],
+   "proofs": [
+    {
+     "lean": "research_floor",
+     "plain_en": "Scientific research gets at least 1%, rising toward world rates.",
+     "plain_ar": "للبحث العلمي ١٪ على الأقل، تتصاعد حتى المعدلات العالمية."
     }
    ]
   },

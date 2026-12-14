@@ -19,5 +19,23 @@
    "The number code `3` does not represent 3% under the stated parts-per-thousand convention; it should be `300`.",
    "The Lean record encodes 3 as the health floor and omits the article’s required gradual increase toward global rates, so it does not state the article exactly."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "c28b2352fa1be208ea00eba7f9718588fe4d679af523a31f2a9acaeb1819f519",
+  "agrees": true,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "ok",
+   "proofs": "ok"
+  },
+  "problems": []
  }
 ]

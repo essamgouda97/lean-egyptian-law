@@ -22,5 +22,26 @@
    "The Lean entry uses 4 instead of the required 40 and labels the subject “school education” rather than education generally.",
    "There are no proofs, although this spending-floor rule should have a proof checking its stated threshold."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "b356ad0a17ec4854d72ea306afdbcb4a333e102bc542e18baab0b43768e4ca08",
+  "agrees": false,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "wrong",
+   "proofs": "missing"
+  },
+  "problems": [
+   "The Lean definition records only the 4% spending floor; it does not state the article's requirement that the percentage rise gradually until matching global rates.",
+   "No proof is provided for this rule, which computes a number."
+  ]
  }
 ]

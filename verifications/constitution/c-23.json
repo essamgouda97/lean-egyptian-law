@@ -20,5 +20,26 @@
    "The Lean spending floor for article 23 therefore states the wrong minimum.",
    "No proof is provided for this quantitative rule, though its numeric encoding needs verification."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "839ca81e218cca198a61046f1ad1d392b12bb134cd24f15383cfcf793c384e1d",
+  "agrees": false,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "wrong",
+   "proofs": "missing"
+  },
+  "problems": [
+   "The Lean code records the 1% floor but does not state the requirement that spending rises gradually until it matches world rates.",
+   "No proof is provided for this numerical rule."
+  ]
  }
 ]

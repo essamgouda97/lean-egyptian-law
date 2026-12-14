@@ -20,5 +20,25 @@
    "The Lean entry for article 21 uses 2 instead of 200 and does not state the required progressive increase toward global rates.",
    "There are no proofs, although this amount rule needs a proof checking that the encoded floor matches the article."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "ac4b89c05beb699bcc1d61ab16aad3c6a1906677e8f924d341a992020ff9fd2c",
+  "agrees": false,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "ok",
+   "proofs": "missing"
+  },
+  "problems": [
+   "No proof is provided for the numeric 2% spending floor."
+  ]
  }
 ]

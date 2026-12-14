@@ -46,8 +46,16 @@ end EgLaw.Labour
 
 namespace EgLaw.Labour
 
-/-- Three months' written notice is enough; two months is not. -/
-theorem three_months_notice_enough : mayEndOpenContract 3 = true ∧ mayEndOpenContract 2 = false := by
-  decide
+/-- Either side may end a contract with no end date with three months' written notice. -/
+theorem either_side_three_months (side : Side) :
+    mayEndContract true ⟨side, true, 3⟩ = true := by
+  cases side <;> decide
+
+/-- Two months is not enough, spoken notice is not enough, and a contract with an end date is
+not ended this way. -/
+theorem notice_must_be_written_and_three_months (side : Side) :
+    mayEndContract true ⟨side, true, 2⟩ = false ∧ mayEndContract true ⟨side, false, 3⟩ = false ∧
+      mayEndContract false ⟨side, true, 3⟩ = false := by
+  cases side <;> decide
 
 end EgLaw.Labour

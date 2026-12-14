@@ -20,5 +20,26 @@
    "The quote covers only the opening clause, while the rule's plain text also covers the forced-labor prohibition and its exceptions.",
    "The Lean code classifies the rule only as a right and does not encode the prohibition or its conditions; its “every citizen” subject is not stated for the right in the article."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "90555b4f2c5608e147f0ff153798e2ce1b1f1780faa70ee7086dfee2f3febf59",
+  "agrees": false,
+  "fields": {
+   "kind": "wrong",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "wrong",
+   "proofs": "ok"
+  },
+  "problems": [
+   "The record combines a right with a prohibition, but its single kind is only “right.”",
+   "The noForcedWork code says “No one may be forced,” which is broader than the article’s prohibition on forcing any citizen."
+  ]
  }
 ]

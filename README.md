@@ -12,7 +12,7 @@ Read it alongside the official text at **[mizanmasr.com/law](https://mizanmasr.c
 
 | Law | Rules | Official copy |
 | --- | --- | --- |
-| Constitution of 2014, as amended in 2019: work, pay, social insurance, taxes, spending floors | 9 | State Information Service |
+| Constitution of 2014, as amended in 2019: work, pay, social insurance, taxes, spending floors | 11 | State Information Service |
 | Income Tax Law 91 of 2005, as amended by Law 7 of 2024: the salary tax | 4 | Official Gazette, via the Egyptian Tax Authority |
 | Labour Law 14 of 2025: yearly raise, hours, leave, notice | 4 | Official Gazette, via the Ministry of Labour |
 
