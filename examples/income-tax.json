@@ -1,0 +1,76 @@
+{
+ "it-8-bands": [
+  {
+   "en": "Net yearly income of 40,000 pounds",
+   "ar": "صافي دخل سنوي ٤٠ ألف جنيه",
+   "lean": "EgLaw.IncomeTax.tax 40000",
+   "unit": "millimes"
+  },
+  {
+   "en": "Net yearly income of 100,000 pounds",
+   "ar": "صافي دخل سنوي ١٠٠ ألف جنيه",
+   "lean": "EgLaw.IncomeTax.tax 100000",
+   "unit": "millimes"
+  },
+  {
+   "en": "Net yearly income of 300,000 pounds",
+   "ar": "صافي دخل سنوي ٣٠٠ ألف جنيه",
+   "lean": "EgLaw.IncomeTax.tax 300000",
+   "unit": "millimes"
+  },
+  {
+   "en": "Net yearly income of 600,000 pounds",
+   "ar": "صافي دخل سنوي ٦٠٠ ألف جنيه",
+   "lean": "EgLaw.IncomeTax.tax 600000",
+   "unit": "millimes"
+  }
+ ],
+ "it-8-lost-bands": [
+  {
+   "en": "Net yearly income of 600,000 pounds",
+   "ar": "صافي دخل سنوي ٦٠٠ ألف جنيه",
+   "lean": "EgLaw.IncomeTax.tax 600000",
+   "unit": "millimes"
+  },
+  {
+   "en": "Net yearly income of 600,010 pounds",
+   "ar": "صافي دخل سنوي ٦٠٠٬٠١٠ جنيه",
+   "lean": "EgLaw.IncomeTax.tax 600010",
+   "unit": "millimes"
+  },
+  {
+   "en": "Net yearly income of 1,500,000 pounds",
+   "ar": "صافي دخل سنوي مليون و٥٠٠ ألف جنيه",
+   "lean": "EgLaw.IncomeTax.tax 1500000",
+   "unit": "millimes"
+  }
+ ],
+ "it-8-rounding": [
+  {
+   "en": "Net yearly income of 100,000 pounds",
+   "ar": "صافي دخل سنوي ١٠٠ ألف جنيه",
+   "lean": "EgLaw.IncomeTax.tax 100000",
+   "unit": "millimes"
+  },
+  {
+   "en": "Net yearly income of 100,009 pounds",
+   "ar": "صافي دخل سنوي ١٠٠٬٠٠٩ جنيه",
+   "lean": "EgLaw.IncomeTax.tax 100009",
+   "unit": "millimes"
+  }
+ ],
+ "it-13-exemption": [
+  {
+   "en": "Yearly salary of 60,000 pounds, before social insurance",
+   "ar": "مرتب سنوي ٦٠ ألف جنيه، قبل التأمينات",
+   "lean": "EgLaw.IncomeTax.salaryTax 60000",
+   "unit": "millimes"
+  },
+  {
+   "en": "Yearly salary of 120,000 pounds, before social insurance",
+   "ar": "مرتب سنوي ١٢٠ ألف جنيه، قبل التأمينات",
+   "lean": "EgLaw.IncomeTax.salaryTax 120000",
+   "unit": "millimes"
+  }
+ ]
+}

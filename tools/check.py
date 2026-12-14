@@ -26,6 +26,7 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))  # so judge.py imports even under python3 -I
@@ -202,13 +203,61 @@ def export(laws: list[dict]) -> dict:
                                           file=law.get("checks_file", law["lean_file"]))
                                      for p in rule.get("proofs", [])]})
         out.append({k: v for k, v in law.items() if k != "rules"} | {"source": source, "rules": rules})
-    stages = json.loads((ROOT / "stages.json").read_text(encoding="utf-8"))
-    return {"format": 1, "stages": stages, "laws": out}
+    goal = json.loads((ROOT / "goal.json").read_text(encoding="utf-8"))
+    return {"format": 2, "goal": goal, "laws": out}
+
+
+UNITS = {"millimes", "days", "yesno", "permille"}
+
+
+def check_examples(laws: list[dict], problems: list[str]) -> None:
+    """Worked examples: each belongs to a rule, and every number in its label is in its input."""
+    for law in laws:
+        path = ROOT / "examples" / f"{law['id']}.json"
+        examples = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        ids = {r["id"] for r in law["rules"]}
+        for rid, items in examples.items():
+            if rid not in ids:
+                problems.append(f"examples/{law['id']}.json: no rule {rid}")
+            for item in items:
+                if item.get("unit") not in UNITS:
+                    problems.append(f"{rid}: example {item.get('en')!r} has unknown unit {item.get('unit')}")
+                inputs = set(re.findall(r"\d+", item["lean"]))
+                for n in re.findall(r"\d[\d,]*", item["en"]):
+                    if n.replace(",", "") not in inputs:
+                        problems.append(f"{rid}: example {item['en']!r} says {n}, which is not in {item['lean']}")
+
+
+def run_examples(laws: list[dict]) -> dict[str, list[dict]]:
+    """Work out every example with the Lean code itself (lake env lean), so a page's examples
+    are computed by the same definitions Lean checked, never typed by hand."""
+    items = []
+    for law in laws:
+        path = ROOT / "examples" / f"{law['id']}.json"
+        for rid, rule_items in (json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}).items():
+            items += [(rid, item) for item in rule_items]
+    if not items:
+        return {}
+    lines = ["import EgLaw", "open EgLaw"]
+    lines += [f'#eval IO.println s!"EX{i}={{{item["lean"]}}}"' for i, (_, item) in enumerate(items)]
+    with tempfile.TemporaryDirectory() as tmp:
+        script = pathlib.Path(tmp, "Examples.lean")
+        script.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        result = subprocess.run(["lake", "env", "lean", str(script)], cwd=ROOT, capture_output=True, text=True,
+                                timeout=600)
+    found = dict(re.findall(r"^EX(\d+)=(.*)$", result.stdout, re.M))
+    if result.returncode or len(found) != len(items):
+        raise SystemExit("could not work out the examples with Lean:\n" + (result.stdout + result.stderr)[-2000:])
+    out: dict[str, list[dict]] = {}
+    for i, (rid, item) in enumerate(items):
+        out.setdefault(rid, []).append(dict(item, result=found[str(i)].strip()))
+    return out
 
 
 def main() -> int:
     problems: list[str] = []
     laws = [check_law(p, problems) for p in sorted((ROOT / "rules").glob("*.json"))]
+    check_examples(laws, problems)
     if not problems and "--no-agreement" not in sys.argv:
         check_agreement(laws, problems)
     for p in problems:
@@ -218,9 +267,14 @@ def main() -> int:
     if problems:
         return 1
     if "--export" in sys.argv:
+        data = export(laws)
+        worked = run_examples(laws)
+        for law in data["laws"]:
+            for rule in law["rules"]:
+                rule["examples"] = worked.get(rule["id"], [])
         (ROOT / "export").mkdir(exist_ok=True)
         (ROOT / "export" / "rules.json").write_text(
-            json.dumps(export(laws), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         print("wrote export/rules.json")
     return 0
 

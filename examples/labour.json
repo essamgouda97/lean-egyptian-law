@@ -1,0 +1,88 @@
+{
+ "l-12": [
+  {
+   "en": "Insured wage of 6,000 pounds",
+   "ar": "أجر تأميني ٦ آلاف جنيه",
+   "lean": "EgLaw.Labour.minimumRaise 6000",
+   "unit": "millimes"
+  },
+  {
+   "en": "Insured wage of 10,000 pounds",
+   "ar": "أجر تأميني ١٠ آلاف جنيه",
+   "lean": "EgLaw.Labour.minimumRaise 10000",
+   "unit": "millimes"
+  }
+ ],
+ "l-117": [
+  {
+   "en": "Six days of 8 hours and a day off",
+   "ar": "ستة أيام ٨ ساعات ويوم راحة",
+   "lean": "EgLaw.Labour.withinHours [8, 8, 8, 8, 8, 8, 0]",
+   "unit": "yesno"
+  },
+  {
+   "en": "Seven days of 8 hours",
+   "ar": "سبعة أيام ٨ ساعات",
+   "lean": "EgLaw.Labour.withinHours [8, 8, 8, 8, 8, 8, 8]",
+   "unit": "yesno"
+  },
+  {
+   "en": "One day of 9 hours, the rest shorter",
+   "ar": "يوم واحد ٩ ساعات والباقي أقل",
+   "lean": "EgLaw.Labour.withinHours [9, 7, 7, 7, 7, 7, 0]",
+   "unit": "yesno"
+  }
+ ],
+ "l-124": [
+  {
+   "en": "First year of work, age 25",
+   "ar": "السنة الأولى من العمل، السن ٢٥",
+   "lean": "EgLaw.Labour.annualLeaveDays ⟨0, 25, false, false⟩",
+   "unit": "days"
+  },
+  {
+   "en": "3 full years, age 30",
+   "ar": "٣ سنوات كاملة، السن ٣٠",
+   "lean": "EgLaw.Labour.annualLeaveDays ⟨3, 30, false, false⟩",
+   "unit": "days"
+  },
+  {
+   "en": "12 full years, age 40",
+   "ar": "١٢ سنة كاملة، السن ٤٠",
+   "lean": "EgLaw.Labour.annualLeaveDays ⟨12, 40, false, false⟩",
+   "unit": "days"
+  },
+  {
+   "en": "2 full years, age 52",
+   "ar": "سنتان كاملتان، السن ٥٢",
+   "lean": "EgLaw.Labour.annualLeaveDays ⟨2, 52, false, false⟩",
+   "unit": "days"
+  },
+  {
+   "en": "3 full years, age 30, in listed risky work",
+   "ar": "٣ سنوات كاملة، السن ٣٠، في عمل خطر مدرج",
+   "lean": "EgLaw.Labour.annualLeaveDays ⟨3, 30, false, true⟩",
+   "unit": "days"
+  }
+ ],
+ "l-156": [
+  {
+   "en": "The worker gives 3 months' notice in writing",
+   "ar": "العامل يخطر كتابة قبل ٣ أشهر",
+   "lean": "EgLaw.Labour.mayEndContract true ⟨.worker, true, 3⟩",
+   "unit": "yesno"
+  },
+  {
+   "en": "The employer says so 3 months before, but not in writing",
+   "ar": "صاحب العمل يخطر قبل ٣ أشهر دون كتابة",
+   "lean": "EgLaw.Labour.mayEndContract true ⟨.employer, false, 3⟩",
+   "unit": "yesno"
+  },
+  {
+   "en": "The worker gives 2 months' notice in writing",
+   "ar": "العامل يخطر كتابة قبل شهرين",
+   "lean": "EgLaw.Labour.mayEndContract true ⟨.worker, true, 2⟩",
+   "unit": "yesno"
+  }
+ ]
+}

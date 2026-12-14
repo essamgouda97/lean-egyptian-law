@@ -16,7 +16,7 @@ Read it alongside the official text at **[mizanmasr.com/law](https://mizanmasr.c
 | Income Tax Law 91 of 2005, as amended by Law 7 of 2024: the salary tax | 4 | Official Gazette, via the Egyptian Tax Authority |
 | Labour Law 14 of 2025: yearly raise, hours, leave, notice | 4 | Official Gazette, via the Ministry of Labour |
 
-The goal is all Egyptian law, in stages: [GOAL.md](GOAL.md).
+The goal is every Egyptian law, decree and decision, all at once: [GOAL.md](GOAL.md).
 
 ## Run the checks
 
@@ -53,6 +53,8 @@ EgLaw/<Law>Checks.lean  what is proved about them
 rules/<law>.json        one record per rule: article, plain words, quote, numbers, proofs
 sources/<law>/          the official copy, its text (tools/extract.py), one file per article
 verifications/<law>/    second-model verdicts (tools/judge.py)
+examples/<law>.json     worked examples; check.py --export works them out with the Lean code
+goal.json               the goal and the size of the whole list
 tools/check.py          the checks that are not Lean proofs, and the export for readers
 ```
 

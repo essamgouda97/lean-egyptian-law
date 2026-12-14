@@ -1,0 +1,14 @@
+{
+ "goal_en": "Every Egyptian law, decree and decision, written as checked code next to its official text.",
+ "goal_ar": "كل القوانين والقرارات المصرية، مكتوبة كودًا يُفحص بجوار نصها الرسمي.",
+ "how_en": "All of it at once: agents work through the whole list in parallel, taking each text as soon as an official copy of it is available.",
+ "how_ar": "كلها مرة واحدة: يعمل الوكلاء على القائمة كاملة بالتوازي، ويأخذون كل نص فور توفر نسخة رسمية منه.",
+ "list": {
+  "name_en": "the Court of Cassation's public index of legislation",
+  "name_ar": "فهرس التشريعات العام بموقع محكمة النقض",
+  "url": "https://cc.gov.eg/sitemap.xml",
+  "count": 164745,
+  "counted_at": "2026-12-14",
+  "note_en": "The count is every entry in the index's legislation sitemaps: laws, decrees and decisions, including ones since amended or repealed."
+ }
+}

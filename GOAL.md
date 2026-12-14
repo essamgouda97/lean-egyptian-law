@@ -4,15 +4,16 @@
 article's structure and cross-references checked, and every rule that sets a number, a right
 or a duty encoded.
 
-## Stages
+## All at once
 
-| Stage | Theme | Laws |
-| --- | --- | --- |
-| 1 | Your pay and your job | The Constitution's articles on work, pay, social insurance, taxes and spending floors; Income Tax Law 91 of 2005 (salary scale, personal exemption, rounding); Labour Law 14 of 2025 (yearly raise, hours, leave, notice). |
-| 2 | Your pension and the rest of your job | Social Insurance Law 148 of 2019 and its executive regulations (your share, the wage limits); the rest of the Labour Law (end of service, compensation, fixed-term contracts); the Constitution's rights and freedoms chapter. |
-| 3 | Your contracts, home and shopping | Civil Code 131 of 1948 (forming a contract, legal and maximum interest), the rent laws, VAT Law 67 of 2016, the stamp tax. |
-| 4 | The shape of every law | Every law split into articles, with each reference to another article checked by Lean. Faults are listed, not fixed. |
-| 5 | Everything else | Rules for the remaining laws and regulations, with dates, so a rule can be read as it stood on a given day. |
+There are no stages. The list is the Court of Cassation's public index of legislation: 164,745
+laws, decrees and decisions in its sitemaps (counted 14 December 2026, including texts since
+amended or repealed). Agents work through all of it in parallel, and a text is taken as soon
+as an official copy of it is available. A law whose only copy is behind a bot check waits
+until a person opens it and saves it by hand.
+
+Progress is one number: texts done out of the whole list. `goal.json` holds the goal and the
+count.
 
 ## When a law is done
 
