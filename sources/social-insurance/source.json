@@ -1,0 +1,31 @@
+{
+ "law_en": "Social Insurance and Pensions Law 148 of 2019",
+ "law_ar": "قانون التأمينات الاجتماعية والمعاشات الصادر بالقانون رقم ١٤٨ لسنة ٢٠١٩",
+ "in_force": "From 1 January 2020.",
+ "copies": [
+  {
+   "file": "law-148-2019-nosi.pdf",
+   "text": false,
+   "what": "The law as published by the National Organization for Social Insurance (155 pages)",
+   "publisher": "National Organization for Social Insurance",
+   "kind": "government",
+   "url": "https://www.nosi.gov.eg/ar/Lists/NOSILibrary/2-12-2019%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF.pdf",
+   "listed_at": "https://www.nosi.gov.eg/ar/Pages/NOSIlibrary/NOSIlibrary.aspx",
+   "fetched_at": "2026-12-14",
+   "how": "The site is behind a bot check, so the owner of this repository opened it in his own browser, and the file was downloaded there.",
+   "sha256": "5b724b9adafc92df5884431c78987f6169616383bc22a3809701072757dc0b8f",
+   "text_note": "The PDF has a text layer, but its font maps some letters wrongly (for example القانرن for القانون), so it cannot be quoted. official.txt is instead made of pages transcribed from the page images: two models from different companies each read the page on their own, and their texts must be the same (sources/social-insurance/transcriptions/).",
+   "transcribed_pages": [
+    {
+     "page": 25,
+     "articles": ["19", "20 (beginning)"],
+     "image": "pdftoppm -r 200 -png -f 25 -l 25 (poppler 24.02.0)",
+     "image_sha256": "8dc63f747f6167c514186d0a248155387d0dfd8f0a66bf655fde42d77b24c8bb",
+     "by": ["agy (Antigravity, Google)", "Claude Opus 5.5 (Anthropic)"],
+     "date": "2026-12-14"
+    }
+   ]
+  }
+ ],
+ "confirmed_by": "The National Organization for Social Insurance's announcement of 30 November 2025 (https://www.nosi.gov.eg/ar/News/Pages/2025-11-30.aspx) names this law as the basis of the 2026 contribution wage limits."
+}

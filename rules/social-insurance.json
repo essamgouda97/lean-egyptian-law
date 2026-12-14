@@ -1,0 +1,174 @@
+{
+ "id": "social-insurance",
+ "title_en": "Social Insurance and Pensions Law 148 of 2019",
+ "title_ar": "قانون التأمينات الاجتماعية والمعاشات رقم ١٤٨ لسنة ٢٠١٩",
+ "about_en": "What employers, workers and the treasury pay towards pensions each month, and how that rises over time.",
+ "about_ar": "ما يدفعه صاحب العمل والعامل والخزانة شهريًا لتأمين المعاشات، وكيف يزيد مع الوقت.",
+ "lean_file": "EgLaw/SocialInsurance.lean",
+ "checks_file": "EgLaw/SocialInsuranceChecks.lean",
+ "drafted_by": {
+  "harness": "claude",
+  "vendor": "anthropic",
+  "model": "claude-opus-5-5",
+  "date": "2026-12-14"
+ },
+ "rules": [
+  {
+   "id": "si-19-employees",
+   "article": "19",
+   "kind": "amount",
+   "lean": [
+    "employerRate",
+    "workerRate",
+    "employerShare",
+    "workerShare"
+   ],
+   "title_en": "Employer 12%, worker 9%",
+   "title_ar": "صاحب العمل ١٢٪ والعامل ٩٪",
+   "plain_en": "For the first group of insured people in Article 2, the employer pays 12% of their wages each month, and each insured worker pays 9% of their own wage.",
+   "plain_ar": "للفئة الأولى من المؤمن عليهم في المادة (٢)، يدفع صاحب العمل ١٢٪ من أجورهم شهريًا، ويدفع كل مؤمن عليه ٩٪ من أجره.",
+   "quote": "الحصة التي يلتزم بها صاحب العمل بواقع (١٢ ٪) من أجور المؤمن عليهم العاملين لديه شهريًا. ب- الحصة التي يلتزم بها المؤمن عليه بواقع (٩٪) من أجره شهريًا",
+   "numbers": [
+    {
+     "text": "١٢ ٪",
+     "code": "120"
+    },
+    {
+     "text": "٩٪",
+     "code": "90"
+    }
+   ],
+   "note_en": "These are the starting rates; si-19-rise says how they rise. Which wage counts, and its lowest and highest amounts, are set elsewhere in the law and its executive regulations.",
+   "proofs": [
+    {
+     "lean": "employee_total_21_percent",
+     "plain_en": "Employer and worker together pay 21% of the wage, for every wage.",
+     "plain_ar": "صاحب العمل والعامل معًا يدفعان ٢١٪ من الأجر، لكل أجر."
+    }
+   ]
+  },
+  {
+   "id": "si-19-chosen",
+   "article": "19",
+   "kind": "amount",
+   "lean": [
+    "chosenIncomeRate",
+    "chosenIncomeContribution"
+   ],
+   "title_en": "21% of the income you choose",
+   "title_ar": "٢١٪ من الدخل الذي تختاره",
+   "plain_en": "For the second and third groups in Article 2, the insured person pays 21% of the monthly contribution income they choose from the table in the law's executive regulations.",
+   "plain_ar": "للفئتين الثانية والثالثة في المادة (٢)، يدفع المؤمن عليه ٢١٪ من دخل الاشتراك الشهري الذي يختاره من الجدول المرفق باللائحة التنفيذية.",
+   "quote": "بواقع (٢١٪) من دخل الاشتراك الشهري الذي يختاره المؤمن عليه من الجدول المرفق باللائحة التنفيذية لهذا القانون",
+   "numbers": [
+    {
+     "text": "٢١٪",
+     "code": "210"
+    }
+   ],
+   "note_en": "The table of incomes to choose from is in the executive regulations and is not encoded.",
+   "proofs": [
+    {
+     "lean": "chosen_income_21_percent",
+     "plain_en": "The contribution is exactly 21% of the chosen income, for every income.",
+     "plain_ar": "الاشتراك هو ٢١٪ بالضبط من الدخل المختار، لكل دخل."
+    }
+   ]
+  },
+  {
+   "id": "si-19-fourth",
+   "article": "19",
+   "kind": "amount",
+   "lean": [
+    "fourthGroupRate",
+    "treasuryRate",
+    "fourthGroupShare",
+    "treasuryShare"
+   ],
+   "title_en": "9% from the person, 12% from the treasury",
+   "title_ar": "٩٪ على المؤمن عليه و١٢٪ على الخزانة",
+   "plain_en": "For the fourth group in Article 2, the insured person pays 9% and the public treasury pays 12%, both of the minimum contribution wage, each month.",
+   "plain_ar": "للفئة الرابعة في المادة (٢)، يدفع المؤمن عليه ٩٪ وتدفع الخزانة العامة ١٢٪، وكلاهما من الحد الأدنى لأجر الاشتراك شهريًا.",
+   "quote": "الحصة التي يلتزم بها المؤمن عليه بواقع (٩٪) من الحد الأدنى لأجر الاشتراك شهريًا. ب. مساهمة الخزانة العامة بواقع (١٢ ٪) من الحد الأدنى لأجر الاشتراك شهريًا",
+   "numbers": [
+    {
+     "text": "٩٪",
+     "code": "90"
+    },
+    {
+     "text": "١٢ ٪",
+     "code": "120"
+    }
+   ],
+   "note_en": "The minimum contribution wage itself is set outside this article; the code takes it as an input.",
+   "proofs": [
+    {
+     "lean": "fourth_group_total_21_percent",
+     "plain_en": "Together the person and the treasury pay 21% of the minimum contribution wage, and for any minimum wage above zero the treasury pays more than the person.",
+     "plain_ar": "يدفع المؤمن عليه والخزانة معًا ٢١٪ من الحد الأدنى لأجر الاشتراك، ولأي حد أدنى أكبر من صفر تدفع الخزانة أكثر من المؤمن عليه."
+    }
+   ]
+  },
+  {
+   "id": "si-19-rise",
+   "article": "19",
+   "kind": "amount",
+   "lean": [
+    "yearsPerRise",
+    "risePerStep",
+    "maxTotal",
+    "startTotal",
+    "totalRate",
+    "employerRateAfter",
+    "workerRateAfter"
+   ],
+   "title_en": "1% more every seven years, up to 26%",
+   "title_ar": "زيادة ١٪ كل سبع سنوات حتى ٢٦٪",
+   "plain_en": "Every seven years from the day the law took effect, the total contribution rate goes up by one percentage point, shared equally between employer and worker, and the total may never go above 26%.",
+   "plain_ar": "كل سبع سنوات من تاريخ العمل بالقانون تزيد نسبة الاشتراكات ١٪، تقسم مناصفة بين صاحب العمل والمؤمن عليه، على ألا يتجاوز إجمالي النسبة ٢٦٪.",
+   "quote": "وتزاد نسبة الاشتراكات كل سبع سنوات اعتبارًا من تاريخ العمل بهذا القانون بنسبة (١٪)، وتقسم مناصفة بين صاحب العمل والمؤمن عليه، على ألا تتجاوز إجمالي نسبة الاشتراكات (٢٦٪)",
+   "numbers": [
+    {
+     "text": "سبع",
+     "code": "7"
+    },
+    {
+     "text": "١٪",
+     "code": "10"
+    },
+    {
+     "text": "٢٦٪",
+     "code": "260"
+    }
+   ],
+   "note_en": "The code applies the rise to the employer's and worker's total of 21%, which is what the article splits between them. The article does not say how a rise is shared for the other groups, so that is not encoded.",
+   "proofs": [
+    {
+     "lean": "first_seven_years_21_percent",
+     "plain_en": "The total rate is 21% for the first seven years.",
+     "plain_ar": "إجمالي النسبة ٢١٪ في السنوات السبع الأولى."
+    },
+    {
+     "lean": "after_seven_years_22_percent",
+     "plain_en": "After seven full years the total rate is 22%.",
+     "plain_ar": "بعد سبع سنوات كاملة يصبح إجمالي النسبة ٢٢٪."
+    },
+    {
+     "lean": "never_above_26_percent",
+     "plain_en": "The total rate never goes above 26%, however many years pass.",
+     "plain_ar": "لا يتجاوز إجمالي النسبة ٢٦٪ مهما مرت السنوات."
+    },
+    {
+     "lean": "capped_from_35_years",
+     "plain_en": "From 35 full years on, the total rate is 26% and rises no more.",
+     "plain_ar": "من ٣٥ سنة كاملة فصاعدًا يكون إجمالي النسبة ٢٦٪ ولا يزيد."
+    },
+    {
+     "lean": "shares_add_up",
+     "plain_en": "The employer's and the worker's rates always add up to the total rate.",
+     "plain_ar": "نسبتا صاحب العمل والعامل تساويان دائمًا إجمالي النسبة."
+    }
+   ]
+  }
+ ]
+}

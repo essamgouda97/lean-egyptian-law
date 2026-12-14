@@ -6,3 +6,5 @@ import EgLaw.Constitution
 import EgLaw.ConstitutionChecks
 import EgLaw.Labour
 import EgLaw.LabourChecks
+import EgLaw.SocialInsurance
+import EgLaw.SocialInsuranceChecks

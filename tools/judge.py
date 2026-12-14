@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Ask a second model to read each rule against its article, blind, and keep its verdict.
 
-    python3 tools/judge.py codex                  # every rule that has no current verdict from codex
+    python3 tools/judge.py agy                    # every rule that has no current verdict from agy
     python3 tools/judge.py agy --law labour       # one law
     python3 tools/judge.py claude --rule l-124    # one rule, even if it already has a verdict
 
@@ -113,6 +113,8 @@ def ask(harness: str, prompt: str) -> dict:
                            input=prompt, text=True, capture_output=True, check=True, cwd=work, timeout=900)
             return json.loads(last.read_text())
         if harness == "agy":
+            # agy reaches for a shell when it can; everything it needs is in the prompt
+            prompt += "\nAnswer from the text above alone. Do not run commands or read files.\n"
             out = subprocess.run([binary, "-p", prompt, "--output-format", "json", "--json-schema",
                                   json.dumps(SCHEMA)], text=True, capture_output=True, check=True, cwd=work,
                                  timeout=900).stdout

@@ -1,0 +1,76 @@
+{
+ "si-19-employees": [
+  {
+   "en": "Monthly wage of 10,000 pounds: the employer pays",
+   "ar": "أجر شهري ١٠ آلاف جنيه: يدفع صاحب العمل",
+   "lean": "EgLaw.SocialInsurance.employerShare 10000",
+   "unit": "millimes"
+  },
+  {
+   "en": "Monthly wage of 10,000 pounds: the worker pays",
+   "ar": "أجر شهري ١٠ آلاف جنيه: يدفع العامل",
+   "lean": "EgLaw.SocialInsurance.workerShare 10000",
+   "unit": "millimes"
+  },
+  {
+   "en": "Monthly wage of 5,000 pounds: the worker pays",
+   "ar": "أجر شهري ٥ آلاف جنيه: يدفع العامل",
+   "lean": "EgLaw.SocialInsurance.workerShare 5000",
+   "unit": "millimes"
+  }
+ ],
+ "si-19-chosen": [
+  {
+   "en": "Chosen income of 3,000 pounds a month",
+   "ar": "دخل مختار ٣ آلاف جنيه شهريًا",
+   "lean": "EgLaw.SocialInsurance.chosenIncomeContribution 3000",
+   "unit": "millimes"
+  }
+ ],
+ "si-19-fourth": [
+  {
+   "en": "Minimum contribution wage of 2,700 pounds: the person pays",
+   "ar": "حد أدنى لأجر الاشتراك ٢٧٠٠ جنيه: يدفع المؤمن عليه",
+   "lean": "EgLaw.SocialInsurance.fourthGroupShare 2700",
+   "unit": "millimes"
+  },
+  {
+   "en": "Minimum contribution wage of 2,700 pounds: the treasury pays",
+   "ar": "حد أدنى لأجر الاشتراك ٢٧٠٠ جنيه: تدفع الخزانة",
+   "lean": "EgLaw.SocialInsurance.treasuryShare 2700",
+   "unit": "millimes"
+  }
+ ],
+ "si-19-rise": [
+  {
+   "en": "Total rate when the law took effect",
+   "ar": "إجمالي النسبة عند بدء العمل بالقانون",
+   "lean": "EgLaw.SocialInsurance.totalRate 0",
+   "unit": "permille"
+  },
+  {
+   "en": "Total rate after 7 full years",
+   "ar": "إجمالي النسبة بعد ٧ سنوات كاملة",
+   "lean": "EgLaw.SocialInsurance.totalRate 7",
+   "unit": "permille"
+  },
+  {
+   "en": "Employer's rate after 7 full years",
+   "ar": "نسبة صاحب العمل بعد ٧ سنوات كاملة",
+   "lean": "EgLaw.SocialInsurance.employerRateAfter 7",
+   "unit": "permille"
+  },
+  {
+   "en": "Worker's rate after 7 full years",
+   "ar": "نسبة العامل بعد ٧ سنوات كاملة",
+   "lean": "EgLaw.SocialInsurance.workerRateAfter 7",
+   "unit": "permille"
+  },
+  {
+   "en": "Total rate after 40 full years",
+   "ar": "إجمالي النسبة بعد ٤٠ سنة كاملة",
+   "lean": "EgLaw.SocialInsurance.totalRate 40",
+   "unit": "permille"
+  }
+ ]
+}

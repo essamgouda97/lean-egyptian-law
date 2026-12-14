@@ -8,6 +8,8 @@
 What is checked, for every rule in rules/*.json:
   - its article text exists in sources/<law>/articles/<article>.txt, and that law's
     source.json names an official copy with its address, fetch date and SHA-256;
+  - where the copy's text cannot be extracted, each page used was transcribed from its image
+    by two models from different companies, and their texts are the same;
   - its quote appears word for word in that article text;
   - every number written in the quote is listed in "numbers", each listed number's words
     are in the quote, and its code form is in the rule's Lean code;
@@ -94,11 +96,33 @@ def check_copies(src_dir: pathlib.Path, source: dict, say) -> None:
             a, b = Counter(words(fresh)), Counter(words(official.read_text(encoding="utf-8")))
             if sum((a & b).values()) < 0.99 * max(sum(a.values()), sum(b.values())):
                 say(f"official.txt does not have the words tools/extract.py finds in {copy['file']}")
+        if copy.get("transcribed_pages"):
+            check_transcriptions(src_dir, copy, official, say)
     known = set(words(official.read_text(encoding="utf-8")))
     for article in sorted((src_dir / "articles").glob("*.txt")):
         missing = [w for w in words(article.read_text(encoding="utf-8")) if w not in known]
         if missing:
             say(f"article {article.stem}: words not in the official copy: {' '.join(missing[:8])}")
+
+
+def check_transcriptions(src_dir: pathlib.Path, copy: dict, official: pathlib.Path, say) -> None:
+    """A copy whose text cannot be extracted is read from its page images instead. Each page
+    needs transcriptions from two companies' models, made on their own, that say the same, and
+    official.txt must be exactly those pages."""
+    agreed = []
+    for entry in copy["transcribed_pages"]:
+        page = entry["page"]
+        files = sorted((src_dir / "transcriptions").glob(f"page-{page:03d}.*.txt"))
+        vendors = {f.name.split(".")[1] for f in files}
+        texts = {norm(f.read_text(encoding="utf-8")) for f in files}
+        if len(vendors) < 2:
+            say(f"page {page} has transcriptions from {len(vendors)} model company, not two")
+        elif len(texts) != 1:
+            say(f"page {page}: the transcriptions are not the same")
+        if files:
+            agreed.append(files[0].read_text(encoding="utf-8"))
+    if Counter(words("\n".join(agreed))) != Counter(words(official.read_text(encoding="utf-8"))):
+        say("official.txt is not exactly the agreed transcribed pages")
 
 
 def check_law(path: pathlib.Path, problems: list[str]) -> dict:

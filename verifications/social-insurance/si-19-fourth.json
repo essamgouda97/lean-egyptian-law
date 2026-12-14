@@ -1,0 +1,20 @@
+[
+ {
+  "harness": "agy",
+  "vendor": "google",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "034fb9e1b0352fbd496fc77ff9945003af4d75a69912160675c955b3a652693e",
+  "agrees": true,
+  "fields": {
+   "code": "ok",
+   "kind": "ok",
+   "numbers": "ok",
+   "plain": "ok",
+   "proofs": "ok",
+   "quote": "ok",
+   "title": "ok"
+  },
+  "problems": []
+ }
+]

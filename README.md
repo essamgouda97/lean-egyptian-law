@@ -15,6 +15,7 @@ Read it alongside the official text at **[mizanmasr.com/law](https://mizanmasr.c
 | Constitution of 2014, as amended in 2019: work, pay, social insurance, taxes, spending floors | 11 | State Information Service |
 | Income Tax Law 91 of 2005, as amended by Law 7 of 2024: the salary tax | 4 | Official Gazette, via the Egyptian Tax Authority |
 | Labour Law 14 of 2025: yearly raise, hours, leave, notice | 4 | Official Gazette, via the Ministry of Labour |
+| Social Insurance and Pensions Law 148 of 2019: what employers, workers and the treasury pay in | 4 | National Organization for Social Insurance, transcribed from page images by two models |
 
 The goal is every Egyptian law, decree and decision, all at once: [GOAL.md](GOAL.md).
 
@@ -52,6 +53,8 @@ EgLaw/<Law>.lean        the rules as code
 EgLaw/<Law>Checks.lean  what is proved about them
 rules/<law>.json        one record per rule: article, plain words, quote, numbers, proofs
 sources/<law>/          the official copy, its text (tools/extract.py), one file per article
+sources/<law>/transcriptions/  where a copy's text can't be extracted: each page read from its
+                        image by two models from different companies; they must match
 verifications/<law>/    second-model verdicts (tools/judge.py)
 examples/<law>.json     worked examples; check.py --export works them out with the Lean code
 goal.json               the goal and the size of the whole list
@@ -63,6 +66,9 @@ tools/check.py          the checks that are not Lean proofs, and the export for 
 - The checks confirm that each quote is in the article text and that every word of the article
   text is in the official copy. They do not confirm word order in the copy; the second
   model's reading covers that.
+- Where an official copy's text cannot be extracted (Law 148 of 2019), the article text comes
+  from two models' separate transcriptions of the page image. They must match exactly, but a
+  mistake both make the same way would not be caught; compare the page yourself.
 - A rule encodes what its article says. Executive regulations, decrees and court rulings that
   change how an article is applied are not encoded unless a rule says so.
 
