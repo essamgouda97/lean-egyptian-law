@@ -61,5 +61,28 @@
   "problems": [
    "plain_ar changes \"تعمل على بناء\" (works to build) into \"وبناء\" (build), making the duty more direct than the article states."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "be8cac8c68ad652e10b16f5558c56ed43c4add778fdb9b1f5b821a9957356c4d",
+  "agrees": false,
+  "fields": {
+   "kind": "wrong",
+   "title": "ok",
+   "plain": "wrong",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "wrong",
+   "proofs": "ok"
+  },
+  "problems": [
+   "The article also prohibits arbitrary dismissal of workers, but this rule presents only the state's positive duties; that omission is not listed in note_en.",
+   "The plain text adds “employers,” which is not stated in the article, and omits the prohibition on arbitrary dismissal.",
+   "The Lean code omits the article’s prohibition on arbitrary dismissal, so it does not state the complete article rule.",
+   "The article combines duties with a prohibition, so kind “duty” alone does not fully describe it."
+  ]
  }
 ]

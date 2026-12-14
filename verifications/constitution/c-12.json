@@ -62,5 +62,23 @@
    "The article also states that work is a duty and honour, and prohibits forced work subject to conditions; kind `right` alone does not capture what the article does.",
    "The Lean scope says `everyone`, but the quoted article text does not explicitly state that scope."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "b25029abca9bd4319b00444847e562a316b3311908f6f69dcc50713877362ade",
+  "agrees": true,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "ok",
+   "proofs": "ok"
+  },
+  "problems": []
  }
 ]

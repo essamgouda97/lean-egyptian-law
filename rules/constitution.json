@@ -49,10 +49,10 @@
    ],
    "title_en": "Workers' rights",
    "title_ar": "حقوق العمال",
-   "plain_en": "The state must keep workers' rights, work for balanced relations between employers and workers, guarantee collective bargaining, and protect workers from risks at work with security, safety and occupational health.",
+   "plain_en": "The state must keep workers' rights, work to build balanced relations between the two sides of production, guarantee ways of collective bargaining, and work to protect workers from risks at work with security, safety and occupational health conditions.",
    "plain_ar": "تلتزم الدولة بالحفاظ على حقوق العمال، وتعمل على بناء علاقات عمل متوازنة بين طرفي الإنتاج، وتكفل سبل التفاوض الجماعي، وتعمل على حماية العمال من مخاطر العمل وتوفير شروط الأمن والسلامة والصحة المهنية.",
    "quote": "تلتزم الدولة بالحفاظ على حقوق العمال، وتعمل على بناء علاقات عمل متوازنة بين طرفى العملية الإنتاجية، وتكفل سبل التفاوض الجماعى، وتعمل على حماية العمال من مخاطر العمل وتوافر شروط الأمن والسلامة والصحة المهنية",
-   "note_en": "The article ends with \"all as the law sets out\": the details are in the Labour Law."
+   "note_en": "The ban on unfair firing in the same sentence is the rule c-13-firing. The article ends with \"all as the law sets out\": the details are in the Labour Law."
   },
   {
    "id": "c-13-firing",
@@ -103,8 +103,8 @@
    "proofs": [
     {
      "lean": "health_floor",
-     "plain_en": "The floor for health is 3%, and it is marked as one that must rise toward world rates.",
-     "plain_ar": "الحد الأدنى لـالصحة هو ٣٪، وهو مُعلَّم بأنه يجب أن يتصاعد حتى المعدلات العالمية."
+     "plain_en": "The floor for health is 3%, and it is marked as one that must rise gradually until it matches world rates.",
+     "plain_ar": "الحد الأدنى لـالصحة هو ٣٪، وهو مُعلَّم بأنه يجب أن يتصاعد تدريجيًا حتى المعدلات العالمية."
     },
     {
      "lean": "floors_add_up_to_10_percent",
@@ -136,8 +136,8 @@
    "proofs": [
     {
      "lean": "education_floor",
-     "plain_en": "The floor for education is 4%, and it is marked as one that must rise toward world rates.",
-     "plain_ar": "الحد الأدنى لـالتعليم هو ٤٪، وهو مُعلَّم بأنه يجب أن يتصاعد حتى المعدلات العالمية."
+     "plain_en": "The floor for education is 4%, and it is marked as one that must rise gradually until it matches world rates.",
+     "plain_ar": "الحد الأدنى لـالتعليم هو ٤٪، وهو مُعلَّم بأنه يجب أن يتصاعد تدريجيًا حتى المعدلات العالمية."
     }
    ]
   },
@@ -164,8 +164,8 @@
    "proofs": [
     {
      "lean": "university_education_floor",
-     "plain_en": "The floor for university education is 2%, and it is marked as one that must rise toward world rates.",
-     "plain_ar": "الحد الأدنى لـالتعليم الجامعي هو ٢٪، وهو مُعلَّم بأنه يجب أن يتصاعد حتى المعدلات العالمية."
+     "plain_en": "The floor for university education is 2%, and it is marked as one that must rise gradually until it matches world rates.",
+     "plain_ar": "الحد الأدنى لـالتعليم الجامعي هو ٢٪، وهو مُعلَّم بأنه يجب أن يتصاعد تدريجيًا حتى المعدلات العالمية."
     }
    ]
   },
@@ -192,8 +192,8 @@
    "proofs": [
     {
      "lean": "research_floor",
-     "plain_en": "The floor for scientific research is 1%, and it is marked as one that must rise toward world rates.",
-     "plain_ar": "الحد الأدنى لـالبحث العلمي هو ١٪، وهو مُعلَّم بأنه يجب أن يتصاعد حتى المعدلات العالمية."
+     "plain_en": "The floor for scientific research is 1%, and it is marked as one that must rise gradually until it matches world rates.",
+     "plain_ar": "الحد الأدنى لـالبحث العلمي هو ١٪، وهو مُعلَّم بأنه يجب أن يتصاعد تدريجيًا حتى المعدلات العالمية."
     }
    ]
   },

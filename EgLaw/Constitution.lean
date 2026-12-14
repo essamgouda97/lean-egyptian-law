@@ -48,12 +48,13 @@ def progressiveIncomeTax : Norm :=
   ⟨38, .duty, "the tax system", "Income tax must rise in several bands with what people can pay."⟩
 
 /-- The least share of the country's income that government spending on something must reach.
-Each article also says the share must rise gradually until it matches world rates. -/
+Each article also says the share must rise gradually until it matches world rates:
+`risesGraduallyToWorldRates` records that duty. -/
 structure SpendingFloor where
   article : Nat
   what : String
   atLeast : Rate
-  risesToWorldRates : Bool
+  risesGraduallyToWorldRates : Bool
   deriving Repr
 
 /-- Articles 18, 19, 21 and 23: the least the government must spend, as a share of the value

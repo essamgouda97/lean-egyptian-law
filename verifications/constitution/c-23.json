@@ -59,5 +59,25 @@
    "proofs": "ok"
   },
   "problems": []
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "f342929e0063f680dac87bb1e8e0dc5912c549800d79ae0091dc47d5df52c1ae",
+  "agrees": false,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "wrong",
+   "proofs": "ok"
+  },
+  "problems": [
+   "The Lean code records only that the rate rises to world rates; it does not represent that the rise must be gradual, as the article requires."
+  ]
  }
 ]

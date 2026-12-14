@@ -58,5 +58,23 @@
   "problems": [
    "plain_en/plain_ar incorrectly say that the first 40,000 pounds are always untaxed; the article applies different starting bands at higher income levels, including 10% from the first pound once income exceeds 600,000 pounds."
   ]
+ },
+ {
+  "harness": "codex",
+  "vendor": "openai",
+  "model": "",
+  "date": "2026-12-13",
+  "fingerprint": "ddc524276fa6014ebe1562bb2a5b8b22153bf081baba05aa1cf3d2ab28dae8f1",
+  "agrees": true,
+  "fields": {
+   "kind": "ok",
+   "title": "ok",
+   "plain": "ok",
+   "quote": "ok",
+   "numbers": "ok",
+   "code": "ok",
+   "proofs": "ok"
+  },
+  "problems": []
  }
 ]
